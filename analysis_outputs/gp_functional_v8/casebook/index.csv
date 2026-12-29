@@ -1,0 +1,67 @@
+tag,graph,pid,i,k,kind,case,mode,cls,explanation,arm,src,rB,extra3,file
+confirm,C1960,C1960-E1,1960,L,E1,A2k,median,A2k,n 仍高于 j，但公共或新候选在全体排序中胜出。,,C,0.5926572494088356,-0.04270406285716011,casebook/confirm_C1960-E1_L.json.gz
+confirm,C2128,C2128-E1,2128,P,E1,A2k,extreme,A2k,n 仍高于 j，但公共或新候选在全体排序中胜出。,,C,18.139545353408636,17.58694637725953,casebook/confirm_C2128-E1_P.json.gz
+confirm,C5870,C5870-E1,5870,L,E1,A3,median,A3,j 已超过 n，第三候选仍胜出。,,C,0.30912940845364284,0.30912940845364284,casebook/confirm_C5870-E1_L.json.gz
+confirm,C1820,C1820-E1,1820,L,E1,A3,extreme,A3,j 已超过 n，第三候选仍胜出。,,C,5.974807638201325,5.974807638201325,casebook/confirm_C1820-E1_L.json.gz
+confirm,N1613,N1613-L-0-1,1613,P,E1,A1,median,A1,分差朝相反方向变化。,,L,0.18944294736637934,0.0,casebook/confirm_N1613-L-0-1_P.json.gz
+confirm,C4358,C4358-E1,4358,L,E1,A1,extreme,A1,分差朝相反方向变化。,,C,17.00762233780402,16.48790298784796,casebook/confirm_C4358-E1_L.json.gz
+confirm,C4372,C4372-E1,4372,L,E1,A2n,median,A2n,偏好更新方向正确，模型仍访问 n。,,C,0.2005937785525062,0.0,casebook/confirm_C4372-E1_L.json.gz
+confirm,C1306,C1306-E1,1306,P,E1,A2n,extreme,A2n,偏好更新方向正确，模型仍访问 n。,,C,4.959749559013978,0.0,casebook/confirm_C1306-E1_P.json.gz
+confirm,N703,N703-L-3-2,703,L,E1,A4,median,A4,模型在两侧均选择唯一最优动作。,,L,0.0,0.0,casebook/confirm_N703-L-3-2_L.json.gz
+confirm,N982,N982-P-2-1,982,P,E1,A4,extreme,A4,模型在两侧均选择唯一最优动作。,,P,0.0,0.0,casebook/confirm_N982-P-2-1_P.json.gz
+confirm,N95,N95-L-0-0,95,P,S1,A0_to_correct,median,A0,B 侧正确不能抵消 A 侧的错误。,,L,0.0,0.0,casebook/confirm_N95-L-0-0_P.json.gz
+confirm,N999,N999-P-0-2,999,P,S1,A0_to_correct,extreme,A0,B 侧正确不能抵消 A 侧的错误。,,P,0.0,0.0,casebook/confirm_N999-P-0-2_P.json.gz
+confirm,C1575,C1575-E1,1575,L,E1,entered,median,A2k,换入的远端节点胜出。,,C,1.2647125653260622,1.2354808796526588,casebook/confirm_C1575-E1_L.json.gz
+confirm,C2404,C2404-S1,2404,P,S1,entered,extreme,A0,换入的远端节点胜出。,,C,33.472504681891266,33.472504681891266,casebook/confirm_C2404-S1_P.json.gz
+confirm,C341,C341-M1,341,P,M1,common,median,A0,共同候选中有节点排在 n 和 j 前面。,,C,0.5605816569231324,0.5538480391609338,casebook/confirm_C341-M1_P.json.gz
+confirm,C5435,C5435-M1,5435,P,M1,common,extreme,A0,共同候选中有节点排在 n 和 j 前面。,,C,25.46264402643693,25.46264402643693,casebook/confirm_C5435-M1_P.json.gz
+confirm,N1294,N1294-P-4-0,1294,P,M1,third_cheaper,median,A0,第三候选比仅从 n 和 j 中按偏好选点更便宜。,,P,0.1957118611818696,-0.24974185782792815,casebook/confirm_N1294-P-4-0_P.json.gz
+confirm,C2881,C2881-M1,2881,P,M1,third_cheaper,extreme,A2k,第三候选比仅从 n 和 j 中按偏好选点更便宜。,,C,0.12570266962600343,-3.570271749449911,casebook/confirm_C2881-M1_P.json.gz
+confirm,N503,N503-P-3-1,503,P,E1,view,median,A1,同一物理前缀随坐标方向改变了动作。,,P,0.0537664811715703,0.0,casebook/confirm_N503-P-3-1_P.json.gz
+confirm,N1109,N1109-L-4-1,1109,P,E1,view,extreme,A0,同一物理前缀随坐标方向改变了动作。,,L,24.93305265922306,24.62031713985969,casebook/confirm_N1109-L-4-1_P.json.gz
+confirm,N1914,N1914-P-1-1,1914,L,M1,ordinary,median,A4,普通动作反转也形成偏好冲突。,,P,0.0,0.0,casebook/confirm_N1914-P-1-1_L.json.gz
+confirm,N1298,N1298-L-1-1,1298,P,M1,ordinary,extreme,A0,普通动作反转也形成偏好冲突。,,L,20.843699782715507,20.49293668209545,casebook/confirm_N1298-L-1-1_P.json.gz
+confirm,N408,N408-L-1-2,408,L,S1,short,median,A4,禁止指定短边后动作恢复。,,L,0.0,0.0,casebook/confirm_N408-L-1-2_L.json.gz
+confirm,N396,N396-L-1-1,396,P,S1,short,extreme,A0,禁止指定短边后动作恢复。,,L,16.707367741375677,16.707367741375677,casebook/confirm_N396-L-1-1_P.json.gz
+confirm,C5334,C5334-S1,5334,P,S1,restore_gain,median,A0,独立同类供体恢复后受体动作损失发生变化。,restore_same,C,0.31183949416691487,0.0,casebook/confirm_C5334-S1_P.json.gz
+confirm,C2778,C2778-E1,2778,P,E1,restore_gain,extreme,A0,独立同类供体恢复后受体动作损失发生变化。,restore_same,C,14.513361624869532,14.474020915196215,casebook/confirm_C2778-E1_P.json.gz
+confirm,C3305,C3305-E1,3305,L,E1,restore_harm,median,A4,独立同类供体恢复后受体动作损失发生变化。,restore_same,C,0.0,0.0,casebook/confirm_C3305-E1_L.json.gz
+confirm,N1893,N1893-L-5-1,1893,P,E1,restore_harm,extreme,A2n,独立同类供体恢复后受体动作损失发生变化。,restore_same,L,0.04554064976676857,0.0,casebook/confirm_N1893-L-5-1_P.json.gz
+confirm,N91,N91-L-5-1,91,L,E1,natural_L,median,A1,B 为模型自身未改动的真实前缀。,,L,0.13134833865945378,0.0,casebook/confirm_N91-L-5-1_L.json.gz
+confirm,N1631,N1631-L-2-1,1631,L,E1,natural_L,extreme,A2n,B 为模型自身未改动的真实前缀。,,L,1.7889373547577327,0.0,casebook/confirm_N1631-L-2-1_L.json.gz
+confirm,N2002,N2002-P-2-1,2002,P,E1,natural_P,median,A1,B 为模型自身未改动的真实前缀。,,P,0.051617895649952755,0.0,casebook/confirm_N2002-P-2-1_P.json.gz
+confirm,N1480,N1480-P-8-2,1480,P,E1,natural_P,extreme,A1,B 为模型自身未改动的真实前缀。,,P,3.4487114939783012,0.0,casebook/confirm_N1480-P-8-2_P.json.gz
+confirm,N1752,,1752,P,,new,extreme,,初始解全部排斥该职责，形成新职责前已有损失。,,P,,,casebook/confirm_N1752_P_new.json.gz
+replica,C1265,C1265-E1,1265,P,E1,A2k,median,A2k,n 仍高于 j，但公共或新候选在全体排序中胜出。,,C,1.0428960083018168,1.0325318897220956,casebook/replica_C1265-E1_P.json.gz
+replica,C2400,C2400-E1,2400,L,E1,A2k,extreme,A2k,n 仍高于 j，但公共或新候选在全体排序中胜出。,,C,19.38073567468449,19.22918493714954,casebook/replica_C2400-E1_L.json.gz
+replica,C2008,C2008-E1,2008,L,E1,A3,median,A3,j 已超过 n，第三候选仍胜出。,,C,0.49350966309303174,0.49350966309303174,casebook/replica_C2008-E1_L.json.gz
+replica,N99,N99-L-1-0,99,L,E1,A3,extreme,A3,j 已超过 n，第三候选仍胜出。,,L,6.4513997324502865,6.4513997324502865,casebook/replica_N99-L-1-0_L.json.gz
+replica,N73,N73-L-3-1,73,L,E1,A1,median,A1,分差朝相反方向变化。,,L,0.1650602478011559,0.0,casebook/replica_N73-L-3-1_L.json.gz
+replica,N447,N447-L-0-1,447,P,E1,A1,extreme,A1,分差朝相反方向变化。,,L,3.6040027108393407,2.8496642864426107,casebook/replica_N447-L-0-1_P.json.gz
+replica,C1901,C1901-E1,1901,L,E1,A2n,median,A2n,偏好更新方向正确，模型仍访问 n。,,C,0.19782309427838315,0.0,casebook/replica_C1901-E1_L.json.gz
+replica,C1773,C1773-E1,1773,P,E1,A2n,extreme,A2n,偏好更新方向正确，模型仍访问 n。,,C,3.142277542312639,0.0,casebook/replica_C1773-E1_P.json.gz
+replica,C1042,C1042-E1,1042,L,E1,A4,median,A4,模型在两侧均选择唯一最优动作。,,C,0.0,0.0,casebook/replica_C1042-E1_L.json.gz
+replica,C1065,C1065-E1,1065,L,E1,A4,extreme,A4,模型在两侧均选择唯一最优动作。,,C,0.0,0.0,casebook/replica_C1065-E1_L.json.gz
+replica,N993,N993-P-2-1,993,P,M1,A0_to_correct,median,A0,B 侧正确不能抵消 A 侧的错误。,,P,0.0,0.0,casebook/replica_N993-P-2-1_P.json.gz
+replica,N999,N999-L-0-1,999,P,S1,A0_to_correct,extreme,A0,B 侧正确不能抵消 A 侧的错误。,,L,0.0,0.0,casebook/replica_N999-L-0-1_P.json.gz
+replica,C885,C885-S1,885,P,S1,entered,median,A2k,换入的远端节点胜出。,,C,1.6458603165686168,1.4492403081420449,casebook/replica_C885-S1_P.json.gz
+replica,C2020,C2020-M1,2020,L,M1,entered,extreme,A0,换入的远端节点胜出。,,C,30.533432111851866,30.533432111851866,casebook/replica_C2020-M1_L.json.gz
+replica,C2781,C2781-E1,2781,P,E1,common,median,A0,共同候选中有节点排在 n 和 j 前面。,,C,0.6035176995495979,0.12377370805904031,casebook/replica_C2781-E1_P.json.gz
+replica,N689,N689-L-2-1,689,P,E1,common,extreme,A0,共同候选中有节点排在 n 和 j 前面。,,L,31.118550104721546,31.118550104721546,casebook/replica_N689-L-2-1_P.json.gz
+replica,N822,N822-P-0-0,822,P,S1,third_cheaper,median,A0,第三候选比仅从 n 和 j 中按偏好选点更便宜。,,P,0.034933159219307036,-0.21168341901092197,casebook/replica_N822-P-0-0_P.json.gz
+replica,C1170,C1170-M1,1170,P,M1,third_cheaper,extreme,A0,第三候选比仅从 n 和 j 中按偏好选点更便宜。,,C,0.05896172539248769,-2.6403129591838317,casebook/replica_C1170-M1_P.json.gz
+replica,N498,N498-L-1-1,498,P,E1,view,median,A2n,同一物理前缀随坐标方向改变了动作。,,L,0.04947204943990983,0.0,casebook/replica_N498-L-1-1_P.json.gz
+replica,N1101,N1101-L-2-1,1101,P,E1,view,extreme,A0,同一物理前缀随坐标方向改变了动作。,,L,19.78034829573242,19.014603858854084,casebook/replica_N1101-L-2-1_P.json.gz
+replica,N532,N532-P-1-0,532,L,M1,ordinary,median,A0,普通动作反转也形成偏好冲突。,,P,0.0,0.0,casebook/replica_N532-P-1-0_L.json.gz
+replica,C1838,C1838-M1,1838,L,M1,ordinary,extreme,A0,普通动作反转也形成偏好冲突。,,C,14.299997079357723,14.299997079357723,casebook/replica_C1838-M1_L.json.gz
+replica,N668,N668-P-4-1,668,L,S1,short,median,A0,禁止指定短边后动作恢复。,,P,0.0,0.0,casebook/replica_N668-P-4-1_L.json.gz
+replica,C891,C891-S1,891,L,S1,short,extreme,A2k,禁止指定短边后动作恢复。,,C,12.323313861825495,12.183922451198807,casebook/replica_C891-S1_L.json.gz
+replica,C2270,C2270-S1,2270,P,S1,restore_gain,median,A3,独立同类供体恢复后受体动作损失发生变化。,restore_same,C,0.39761239931616776,0.39761239931616776,casebook/replica_C2270-S1_P.json.gz
+replica,C1906,C1906-S1,1906,L,S1,restore_gain,extreme,A3,独立同类供体恢复后受体动作损失发生变化。,restore_same,C,10.927510453100972,10.927510453100972,casebook/replica_C1906-S1_L.json.gz
+replica,C2778,C2778-E1,2778,L,E1,restore_harm,median,A4,独立同类供体恢复后受体动作损失发生变化。,restore_same,C,0.0,0.0,casebook/replica_C2778-E1_L.json.gz
+replica,N996,N996-L-1-1,996,P,S1,restore_harm,extreme,A0,独立同类供体恢复后受体动作损失发生变化。,restore_same,L,0.0,0.0,casebook/replica_N996-L-1-1_P.json.gz
+replica,N694,N694-L-2-1,694,L,E1,natural_L,median,A2n,B 为模型自身未改动的真实前缀。,,L,0.12110726643598616,0.0,casebook/replica_N694-L-2-1_L.json.gz
+replica,N1059,N1059-L-6-0,1059,L,E1,natural_L,extreme,A2n,B 为模型自身未改动的真实前缀。,,L,1.7506917002699482,0.0,casebook/replica_N1059-L-6-0_L.json.gz
+replica,N547,N547-P-3-0,547,P,E1,natural_P,median,A2n,B 为模型自身未改动的真实前缀。,,P,0.010940152796742401,0.0,casebook/replica_N547-P-3-0_P.json.gz
+replica,N753,N753-P-7-1,753,P,E1,natural_P,extreme,A0,B 为模型自身未改动的真实前缀。,,P,3.0666628611958187,3.0666628611958187,casebook/replica_N753-P-7-1_P.json.gz
+replica,N676,,676,P,,new,extreme,,初始解全部排斥该职责，形成新职责前已有损失。,,P,,,casebook/replica_N676_P_new.json.gz

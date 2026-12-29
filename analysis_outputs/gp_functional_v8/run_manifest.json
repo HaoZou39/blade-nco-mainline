@@ -1,0 +1,331 @@
+{
+  "protocol": "10947567e8d6adb74512976bf3dbd61c690147a0f723115305e081f0976e475e",
+  "sections": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18"
+  ],
+  "commit": "04088a6a6d1324cb700759fd0cd7f7f1230721fd",
+  "origin": "f427e8af209ed8f3d7cea86775b25def4a96074f",
+  "ff": false,
+  "status": "bf1726fb9fcee345d6b98b8df0a2ba9fdb86fd8bee40c443f068f3daf349e834",
+  "baseline": "3b1d04f19b150291026bc91d35efbc951d8da45a",
+  "prior": {
+    "pomo_lehd_interpretability/gpf7/restricted.py": [
+      "a54bbb986237f4192e9966d30b52c17d16a3d099a60b7483f0dffe5ba2e5fcc7",
+      "a54bbb986237f4192e9966d30b52c17d16a3d099a60b7483f0dffe5ba2e5fcc7"
+    ],
+    "pomo_lehd_interpretability/gpf7/ledger.py": [
+      "e77c315c06da844ecccba6cc3f19bd7f47c4691f3a2e8a4df7186d777f346273",
+      "e77c315c06da844ecccba6cc3f19bd7f47c4691f3a2e8a4df7186d777f346273"
+    ],
+    "pomo_lehd_interpretability/gpf7/audit.py": [
+      "188182cc7dcb450b3ee8b96943d50a0e368e8bb75dc60e9d00e577be625cf5fa",
+      "188182cc7dcb450b3ee8b96943d50a0e368e8bb75dc60e9d00e577be625cf5fa"
+    ],
+    "pomo_lehd_interpretability/gpf7/tests.py": [
+      "7d50c70c531a22a30d904178573e4da6ca80d439a68a249bd7e8e32a59bda701",
+      "7d50c70c531a22a30d904178573e4da6ca80d439a68a249bd7e8e32a59bda701"
+    ],
+    "pomo_lehd_interpretability/gpf7/certify.py": [
+      "5b654c0fec4f10aa1296e5196a5ccc7a4d2085ab9b2aad89242a97a813f087a7",
+      "5b654c0fec4f10aa1296e5196a5ccc7a4d2085ab9b2aad89242a97a813f087a7"
+    ],
+    "pomo_lehd_interpretability/gpf7/resources.py": [
+      "d3c15e9ed24d2e2db89848a2ecb6d368052694d45cc6a7d81eac695f560b2098",
+      "d3c15e9ed24d2e2db89848a2ecb6d368052694d45cc6a7d81eac695f560b2098"
+    ],
+    "pomo_lehd_interpretability/gpf7/conditional.py": [
+      "d6fcd4cbdda92bc759a354b68c062810339d7717cccdf1049a443e1ebc2d202a",
+      "d6fcd4cbdda92bc759a354b68c062810339d7717cccdf1049a443e1ebc2d202a"
+    ],
+    "pomo_lehd_interpretability/gpf7/history.py": [
+      "7db69c51821e6535a6405d707c21d08e05c1da7f3489cb21f3c5a62c45056942",
+      "7db69c51821e6535a6405d707c21d08e05c1da7f3489cb21f3c5a62c45056942"
+    ],
+    "pomo_lehd_interpretability/gpf7/extra.py": [
+      "2201f493cfc4fbaf8d105044d1b207e349481c0c365dcd465041de6a07051926",
+      "2201f493cfc4fbaf8d105044d1b207e349481c0c365dcd465041de6a07051926"
+    ],
+    "pomo_lehd_interpretability/gpf7/resume.py": [
+      "e905d22900549d7984b65041eeedd689c82ed11b3036abf3205ab66f07a28df2",
+      "e905d22900549d7984b65041eeedd689c82ed11b3036abf3205ab66f07a28df2"
+    ],
+    "pomo_lehd_interpretability/gpf7/package_data.py": [
+      "27fb5c1e8a3a170810d477156e815cd6cdd153b4a11abe9c850b42f610a1772e",
+      "27fb5c1e8a3a170810d477156e815cd6cdd153b4a11abe9c850b42f610a1772e"
+    ],
+    "pomo_lehd_interpretability/gpf7/diagnostics.py": [
+      "1b924c48ac9b1872e3a7e8468884f8b86c533c9d172c48c6cb27dc8aed1d2854",
+      "1b924c48ac9b1872e3a7e8468884f8b86c533c9d172c48c6cb27dc8aed1d2854"
+    ],
+    "pomo_lehd_interpretability/gpf7/viewer.py": [
+      "4b6fa25b0a14754d7b346916d14dd00eab7ef477a7c1df1fb9c29a5f2642a978",
+      "4b6fa25b0a14754d7b346916d14dd00eab7ef477a7c1df1fb9c29a5f2642a978"
+    ],
+    "pomo_lehd_interpretability/gpf7/close.py": [
+      "b80188d0233f33afece522f0597f166a44b72949fde9ca8de3338bc8e7047654",
+      "b80188d0233f33afece522f0597f166a44b72949fde9ca8de3338bc8e7047654"
+    ],
+    "pomo_lehd_interpretability/gpf7/state.py": [
+      "e0ebaad6e1b1873cdc636e98ddf35994d79f1af9c256c565b07d2592c9fc2095",
+      "e0ebaad6e1b1873cdc636e98ddf35994d79f1af9c256c565b07d2592c9fc2095"
+    ],
+    "pomo_lehd_interpretability/gpf7/base.py": [
+      "dfe9e4c1c676eb4660aa82582e0665b3910fc58ac8433eedcbf471c6fa77cd54",
+      "dfe9e4c1c676eb4660aa82582e0665b3910fc58ac8433eedcbf471c6fa77cd54"
+    ],
+    "pomo_lehd_interpretability/gpf7/novel.py": [
+      "0d918925ca49dcf883cd224c403e25d2159c145b345e7fcdb67107516351855d",
+      "0d918925ca49dcf883cd224c403e25d2159c145b345e7fcdb67107516351855d"
+    ],
+    "pomo_lehd_interpretability/gpf7/shared.py": [
+      "045c176c8d400b8f42ff60bee863b847e28cc263e340d16d8e577406a1a3c99f",
+      "045c176c8d400b8f42ff60bee863b847e28cc263e340d16d8e577406a1a3c99f"
+    ],
+    "pomo_lehd_interpretability/gpf7/challenge.py": [
+      "e10a65cf58d921a0c8fe2a41c6d4eefe93a4c1068bd78bdcb69b34b1fb025697",
+      "e10a65cf58d921a0c8fe2a41c6d4eefe93a4c1068bd78bdcb69b34b1fb025697"
+    ],
+    "pomo_lehd_interpretability/gpf7/near.py": [
+      "5e757fc6e3b9a6d681cebe87af0d421cbd7c428bae0a1045204388306cbeabd8",
+      "5e757fc6e3b9a6d681cebe87af0d421cbd7c428bae0a1045204388306cbeabd8"
+    ],
+    "pomo_lehd_interpretability/gpf7/joint_replay.py": [
+      "6fe64d0f416c21178cbca288052c88bd423c08146fdfa2c515375c168bbabed6",
+      "6fe64d0f416c21178cbca288052c88bd423c08146fdfa2c515375c168bbabed6"
+    ],
+    "pomo_lehd_interpretability/gpf7/bstudy.py": [
+      "472a5154d201d895864d5b22f79b99ceefd3a8a6bdd2bf930a9c61c17272eb93",
+      "472a5154d201d895864d5b22f79b99ceefd3a8a6bdd2bf930a9c61c17272eb93"
+    ],
+    "pomo_lehd_interpretability/gpf7/check_integrity.py": [
+      "9394df15592c4b5c6ab80517a1c54662de6e76bc0795c6f4bc01dd118c4461d4",
+      "9394df15592c4b5c6ab80517a1c54662de6e76bc0795c6f4bc01dd118c4461d4"
+    ],
+    "pomo_lehd_interpretability/gpf7/prices.py": [
+      "7509e4f2e917d5b9b8a69333506d5ea34bfaa71241f97ae2b2acdcfe22dd5a9a",
+      "7509e4f2e917d5b9b8a69333506d5ea34bfaa71241f97ae2b2acdcfe22dd5a9a"
+    ],
+    "pomo_lehd_interpretability/gpf7/repair.py": [
+      "18a21e1292af121cc12856c015835f81c7f2bb95925e81c2edd8ac821c96c046",
+      "18a21e1292af121cc12856c015835f81c7f2bb95925e81c2edd8ac821c96c046"
+    ],
+    "pomo_lehd_interpretability/gpf7/design_pairs.py": [
+      "26004e88b1f4680d9a3c69baab48874e282f19f8a95b9d1544d0d28ba43cbcb3",
+      "26004e88b1f4680d9a3c69baab48874e282f19f8a95b9d1544d0d28ba43cbcb3"
+    ],
+    "pomo_lehd_interpretability/gpf7/publish.py": [
+      "dfd2942c395a779f5c5efb0233f30008ce27876d16fc98d5d57147b8c78e1b93",
+      "dfd2942c395a779f5c5efb0233f30008ce27876d16fc98d5d57147b8c78e1b93"
+    ],
+    "pomo_lehd_interpretability/gpf7/behavior.py": [
+      "96a088600366ac04229ef7cbcd67068edf225b1c1771d9015b31c5701416d321",
+      "96a088600366ac04229ef7cbcd67068edf225b1c1771d9015b31c5701416d321"
+    ],
+    "pomo_lehd_interpretability/gpf7/real_controls.py": [
+      "0a6b68861d1c9e19d761a27eaf2cc370db9acc03f31a6bd68747b0f0bf816baf",
+      "0a6b68861d1c9e19d761a27eaf2cc370db9acc03f31a6bd68747b0f0bf816baf"
+    ],
+    "pomo_lehd_interpretability/gpf7/net.py": [
+      "d56670adc597a706153eb3fb877813c163485191fd42390616aec08dbf6f9400",
+      "d56670adc597a706153eb3fb877813c163485191fd42390616aec08dbf6f9400"
+    ],
+    "pomo_lehd_interpretability/gpf7/statistics.py": [
+      "2973dc864c7173c648c3e7f693a4af4decddf580238567adbd5622d40524e8c7",
+      "2973dc864c7173c648c3e7f693a4af4decddf580238567adbd5622d40524e8c7"
+    ],
+    "pomo_lehd_interpretability/gpf7/tables.py": [
+      "a9cd6e2f789ca864907eeefb42881f60c854a9090176b73e4256676042985a17",
+      "a9cd6e2f789ca864907eeefb42881f60c854a9090176b73e4256676042985a17"
+    ],
+    "pomo_lehd_interpretability/gpf7/replay_cases.py": [
+      "afb6b2323d34b6c9fd748f6a04956df2c3ccd2417dd670267fa64eff10578679",
+      "afb6b2323d34b6c9fd748f6a04956df2c3ccd2417dd670267fa64eff10578679"
+    ],
+    "pomo_lehd_interpretability/gpf7/discovery.py": [
+      "2c56cbb4835e3f786a93b730f01a027e6bdb08d6bb1676d407ce11213c4177e3",
+      "2c56cbb4835e3f786a93b730f01a027e6bdb08d6bb1676d407ce11213c4177e3"
+    ],
+    "pomo_lehd_interpretability/gpf7/companion_check.py": [
+      "cc8b73f83446464c1de3083dbc71efc04a7fa600ac5891ac999fd8448c42ba8a",
+      "cc8b73f83446464c1de3083dbc71efc04a7fa600ac5891ac999fd8448c42ba8a"
+    ],
+    "pomo_lehd_interpretability/gpf7/supplement.py": [
+      "6e0556b0dee3a967d12bb612a2ce2e6e59803bd922ebb92c343cfc94d021109e",
+      "6e0556b0dee3a967d12bb612a2ce2e6e59803bd922ebb92c343cfc94d021109e"
+    ],
+    "pomo_lehd_interpretability/gpf7/oracle.py": [
+      "630fe48849c42de6397712d1cceb55a409e5b789ed36b8fc8faa22e4f8973cad",
+      "630fe48849c42de6397712d1cceb55a409e5b789ed36b8fc8faa22e4f8973cad"
+    ],
+    "pomo_lehd_interpretability/gpf7/companion_score.py": [
+      "2e76e93904293f029fc90d6c116d84d54aa85a492664daa33621c400757c2ef7",
+      "2e76e93904293f029fc90d6c116d84d54aa85a492664daa33621c400757c2ef7"
+    ],
+    "pomo_lehd_interpretability/gpf7/jobs.py": [
+      "1a5582799bdab2c955d1ee079eb89b9e7d7f7c1e9fbbac74c8fb1868bd413ea3",
+      "1a5582799bdab2c955d1ee079eb89b9e7d7f7c1e9fbbac74c8fb1868bd413ea3"
+    ],
+    "pomo_lehd_interpretability/gpf7/lines.py": [
+      "e85d32b558aef4c08fb3cb56c2a4ebef83f9b6168821d0ddae04b1aad4d59cd2",
+      "e85d32b558aef4c08fb3cb56c2a4ebef83f9b6168821d0ddae04b1aad4d59cd2"
+    ],
+    "pomo_lehd_interpretability/gpf7/robust.py": [
+      "384868c1f75d8bc4128337150c1a7245beae874d654d7197c49d993ec41d8db1",
+      "384868c1f75d8bc4128337150c1a7245beae874d654d7197c49d993ec41d8db1"
+    ],
+    "pomo_lehd_interpretability/gpf7/exact.py": [
+      "42322a6fbcaba51849ed01913196b16749d31a07686e9f21bf571af41ffe41af",
+      "42322a6fbcaba51849ed01913196b16749d31a07686e9f21bf571af41ffe41af"
+    ],
+    "pomo_lehd_interpretability/gpf7/__init__.py": [
+      "dfe6308fb25519edd2c8cb242d177724f4f19c4aeca25e3c729c6f9042d1b833",
+      "dfe6308fb25519edd2c8cb242d177724f4f19c4aeca25e3c729c6f9042d1b833"
+    ],
+    "pomo_lehd_interpretability/gpf7/queue.py": [
+      "a88c0076c096d9d5ff4ce05585022f3b15b47bdaf313680f4ae36ec5c30b67e0",
+      "a88c0076c096d9d5ff4ce05585022f3b15b47bdaf313680f4ae36ec5c30b67e0"
+    ],
+    "pomo_lehd_interpretability/gpf7/companion.py": [
+      "fb0a9d2512644ecafb5f1f950c318c442e90adfc512582c9f1dddb0a280d2c64",
+      "fb0a9d2512644ecafb5f1f950c318c442e90adfc512582c9f1dddb0a280d2c64"
+    ],
+    "pomo_lehd_interpretability/gpf7/suffix.py": [
+      "514d2b0f5ffd9897181c3bd0b8975e782e47f3ba22c46098a61ed834d8d9ca14",
+      "514d2b0f5ffd9897181c3bd0b8975e782e47f3ba22c46098a61ed834d8d9ca14"
+    ],
+    "pomo_lehd_interpretability/gpf7/probing.py": [
+      "4a7ae7b429d44c2a6f7d590abf3bbc651aa163bac62139b259b42bef905fdff8",
+      "4a7ae7b429d44c2a6f7d590abf3bbc651aa163bac62139b259b42bef905fdff8"
+    ],
+    "pomo_lehd_interpretability/gpf7/checkpoints.py": [
+      "bc027a58279d69201e780a55908fbf01350732f0beac9b72f5329923e0e880b0",
+      "bc027a58279d69201e780a55908fbf01350732f0beac9b72f5329923e0e880b0"
+    ],
+    "pomo_lehd_interpretability/gpf7/intake.py": [
+      "0771acca93b5ba9570a8ab7db7a5bf9e4ba7c141f8608d672d278fb6321f9bbc",
+      "0771acca93b5ba9570a8ab7db7a5bf9e4ba7c141f8608d672d278fb6321f9bbc"
+    ],
+    "pomo_lehd_interpretability/gpf7/freeze.py": [
+      "b51326e5050324ce0eb1ea50418e494545bfb50cef82be0623068e8b4c6f37ae",
+      "b51326e5050324ce0eb1ea50418e494545bfb50cef82be0623068e8b4c6f37ae"
+    ],
+    "pomo_lehd_interpretability/gpf7/accept.py": [
+      "0d93c9ed15f71d70deca89f30aaf4cbaea066caf4793e05cab6b9c25afa922ec",
+      "0d93c9ed15f71d70deca89f30aaf4cbaea066caf4793e05cab6b9c25afa922ec"
+    ],
+    "pomo_lehd_interpretability/gpf7/internal.py": [
+      "bedbbcae35e70678c273318cb32ca860e70b27fcc8c59b04ac22230843830502",
+      "bedbbcae35e70678c273318cb32ca860e70b27fcc8c59b04ac22230843830502"
+    ],
+    "pomo_lehd_interpretability/gpf7/extend_match.py": [
+      "c2e6b2248237b835cfb3593daef5368c36c90e7f07e80a86b57b22b6a267e546",
+      "c2e6b2248237b835cfb3593daef5368c36c90e7f07e80a86b57b22b6a267e546"
+    ],
+    "pomo_lehd_interpretability/gpf7/cutflow.py": [
+      "34c953230a6d939786c6e1380ad4fd029fa278e9ef736bfe19981cd63d55e729",
+      "34c953230a6d939786c6e1380ad4fd029fa278e9ef736bfe19981cd63d55e729"
+    ],
+    "pomo_lehd_interpretability/gpf7/connected.py": [
+      "03cb39ef91b490756576384e22591d54708c911d3b26cb738f56e94c29c5126f",
+      "03cb39ef91b490756576384e22591d54708c911d3b26cb738f56e94c29c5126f"
+    ],
+    "pomo_lehd_interpretability/gpf7/extensions.py": [
+      "a4da27dd2c691dd68e5a994211b76ceb4170e03f3aa416ac52c3eb2c120cc36c",
+      "a4da27dd2c691dd68e5a994211b76ceb4170e03f3aa416ac52c3eb2c120cc36c"
+    ],
+    "pomo_lehd_interpretability/gpf7/bridge.py": [
+      "d331182d39fba3f7f95a4b992b03769aaf264462f42891f28c9797550e188068",
+      "d331182d39fba3f7f95a4b992b03769aaf264462f42891f28c9797550e188068"
+    ],
+    "pomo_lehd_interpretability/gpf7/panels.py": [
+      "d89f8d9a112512db31342aaff6044b690d05d9e6903c52568d09dc184ad106ba",
+      "d89f8d9a112512db31342aaff6044b690d05d9e6903c52568d09dc184ad106ba"
+    ],
+    "pomo_lehd_interpretability/gpf7/fullprobe.py": [
+      "517c07e8124c07bf0f0a09007f91be5fcd0a3bb4bb0a26ffe3e50ab0451fcf6f",
+      "517c07e8124c07bf0f0a09007f91be5fcd0a3bb4bb0a26ffe3e50ab0451fcf6f"
+    ],
+    "pomo_lehd_interpretability/gpf7/origin.py": [
+      "bfe88619ab216124797422287b6c28ac7ac4413c9ceedc0d272222e4bf39772b",
+      "bfe88619ab216124797422287b6c28ac7ac4413c9ceedc0d272222e4bf39772b"
+    ],
+    "pomo_lehd_interpretability/gpf7/recompute.py": [
+      "ee11705a1e31314566c1636943f4be0f4255db5cacad6640171ddb783132a35f",
+      "ee11705a1e31314566c1636943f4be0f4255db5cacad6640171ddb783132a35f"
+    ],
+    "pomo_lehd_interpretability/gpf7/casefiles.py": [
+      "9e6aa4fcf5e0ebe4b6b2c8b4122e5afed0db7f4eeec740603909ad2503380c62",
+      "9e6aa4fcf5e0ebe4b6b2c8b4122e5afed0db7f4eeec740603909ad2503380c62"
+    ],
+    "analysis_outputs/gp_functional_v7/README.md": [
+      "84d8e184acb65eba163ae47b5f581171b22bc9fbf80e90bf9bf150e5343a1078",
+      "cf92f48c43bedae9a2f332cb3298e48f54ec7509b058749ec82e84a5a19fc139"
+    ]
+  },
+  "model": {
+    "P": {
+      "path": "/home/haozou/blade-nco-mainline/pomo_lehd_interpretability/vendor/POMO/NEW_py_ver/TSP/POMO/result/saved_tsp100_model2_longTrain/checkpoint-3100.pt",
+      "epoch": 3100,
+      "sha256": "5c624bc4b9eb30efb45bf50f927513ae46d483d623c3870211ba0cc2e7d400bf"
+    },
+    "L": {
+      "path": "/home/haozou/blade-nco-mainline/experiments/BLADE_LEHD_FIXED_K100_BLADE_HARD10K_V1/vendor/LEHD/TSP/result/20230509_153705_train/checkpoint-150.pt",
+      "epoch": 150,
+      "sha256": "ead8dc462d9b1f6a09fa77025ac8a0c594660f3f1f02fb0d104eeffe48fffa8c"
+    }
+  },
+  "backend": {
+    "backend": "concorde_cli",
+    "binary": "/home/haozou/blade-nco-mainline/third_party/concorde/concorde",
+    "binary_hash": "38a647d3f04196231c725e90d23c2c883c0a23899f9bab8a257ae6f777d1dec0",
+    "invoke_mode": "native",
+    "wsl_distro": "Ubuntu"
+  },
+  "libraries": {
+    "torch": "2.6.0+cu124",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "numpy": "2.2.6",
+    "numba": "0.68.0",
+    "scikit-learn": "1.7.2",
+    "pyarrow": "25.0.1"
+  },
+  "platform": "Linux-5.15.0-125-generic-x86_64-with-glibc2.35",
+  "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+  "start": 1798537839,
+  "deadline": 1798797039,
+  "clock_measure": [
+    1798538083.188318,
+    66614032.14718862
+  ],
+  "reconstructed_start_monotonic": 66613787.95887127,
+  "disk": [
+    30704306565120,
+    28426749202432,
+    1028704649216
+  ],
+  "cache": [
+    405533106176,
+    18464768,
+    405514641408
+  ],
+  "cpus": 112
+}

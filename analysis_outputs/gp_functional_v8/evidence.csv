@@ -1,0 +1,13 @@
+level,question,model,observation,limit,verdict
+I,动态职责真值,LEHD,确认证书、四格和禁用后唯一最优,模型没有得到禁令,SUPPORTED
+I,动态职责真值,POMO,确认证书、四格和禁用后唯一最优,模型没有得到禁令,SUPPORTED
+II,受控行为,LEHD,同图合法单交换与 D4 配对,仅对指定构造和已配对状态,SUPPORTED
+II,受控行为,POMO,同图合法单交换与 D4 配对,仅对指定构造和已配对状态,SUPPORTED
+III,自然代价,LEHD,完整原生轨迹、逐步差额和覆盖界,已识别损失不等于可挽回损失,SUPPORTED_B5_GT_10_PERCENT
+III,自然代价,POMO,完整原生轨迹、逐步差额和覆盖界,已识别损失不等于可挽回损失,SUPPORTED_LOWER_BOUND_ONLY
+IV,原生消息有功能,LEHD,局部操作改变分差并有实际改选,相对强对照的净作用仍不确定,PARTIAL
+IV,原生消息有功能,POMO,局部操作改变分差并有实际改选,相对强对照的净作用仍不确定,PARTIAL
+V,职责特异性知识利用,LEHD,普通反转交互、独立恢复和选择性,匹配失衡，损伤和恢复缺乏一致特异性,INCONCLUSIVE
+V,职责特异性知识利用,POMO,普通反转交互、独立恢复和选择性,匹配失衡，损伤和恢复缺乏一致特异性,INCONCLUSIVE
+VI,自然成本因果作用,LEHD,首次触发、同受体闭环与等剂量对照,有个案，跨批主效应缺少非零图,LIMITED
+VI,自然成本因果作用,POMO,首次触发、同受体闭环与等剂量对照,有个案，跨批主效应缺少非零图,LIMITED

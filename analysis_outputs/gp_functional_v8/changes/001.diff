@@ -1,0 +1,42 @@
+--- a/__main__.py
++++ b/__main__.py
+@@ -1,6 +1,7 @@
+ """Independent restartable V8 queue. All scientific decisions come from separate modules."""
+ from .base import *
+ def progress(**kw):
++    kw.pop('utc',None)
+     cap=shutil.disk_usage(Z/'cache');local=shutil.disk_usage(Z)
+     z=dict(start=START,utc=now(),elapsed=time.time()-START,remaining=DEAD-time.time(),pid=os.getpid(),unit=os.getenv('GPF_UNIT'),rss_free_cache_gib=cap.free/2**30,local_free_gib=local.free/2**30,**kw)
+     save('status.json',z,pretty=True)
+--- a/prior.py
++++ b/prior.py
+@@ -92,7 +92,16 @@
+             if s['B4']:qn=s['vals']['nn_regret']
+             else:qn=length(d,vp(d,np.r_[p,n]))-base
+             ban=[];ws=active_sets(tr,t,j);u=t[j+1:]
+-            for typ,e in ([('B5',None)] if s['B5'] else [])+([('B7',tuple(b['e'])) for b in s['b7proof'] if b.get('now') and b.get('later')] if s['B7'] else [])+([('B3',None)] if s['B3'] and not s['B7'] else []):
++            # A B7 state has at least one strict ban witness. Other incident bans can tie.
++            prices=[('B5',None)] if s['B5'] else []
++            if s['B7']:
++                for b in s['b7proof']:
++                    if not (b.get('now') and b.get('later')):continue
++                    diff=length(d,np.asarray(b['now']))-length(d,np.asarray(b['later']))
++                    assert diff<=0
++                    prices.append(('B7' if diff<0 else 'B6_tied_ban',tuple(b['e'])))
++            elif s['B3']:prices.append(('B3',None))
++            for typ,e in prices:
+                 if len(p)>1:
+                     opts=dict(us=[n]) if e is None else dict(bs=[e])
+                     w1=blocks(d,l,np.r_[p,n],**opts);w2=blocks(d,l,np.r_[p,x0],**opts)
+--- a/waitphase.py
++++ b/waitphase.py
+@@ -8,6 +8,7 @@
+     libc.inotify_add_watch(fd,os.fsencode(Z),0x80)
+     while True:
+         z=read(f)
+-        if d.is_file() or z.get('failed') or time.time()>=until:print(z);break
+-        if select.select([fd],[],[],max(0,until-time.time()))[0]:os.read(fd,65536)
++        deadline=min(until,datetime.datetime.fromisoformat(z['utc']).timestamp()+240)
++        if d.is_file() or z.get('failed') or z.get('phase_done') or time.time()>=deadline:print(z);break
++        if select.select([fd],[],[],max(0,deadline-time.time()))[0]:os.read(fd,65536)
+ if __name__=='__main__':waitphase(sys.argv[1])

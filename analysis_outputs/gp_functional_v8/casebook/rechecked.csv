@@ -1,0 +1,67 @@
+tag,graph,case,method,verified
+confirm,C1960,A2k,memoized independent recursion,True
+confirm,C2128,A2k,memoized independent recursion,True
+confirm,C5870,A3,memoized independent recursion,True
+confirm,C1820,A3,memoized independent recursion,True
+confirm,N1613,A1,fresh permutation,True
+confirm,C4358,A1,memoized independent recursion,True
+confirm,C4372,A2n,memoized independent recursion,True
+confirm,C1306,A2n,memoized independent recursion,True
+confirm,N703,A4,memoized independent recursion,True
+confirm,N982,A4,fresh permutation,True
+confirm,N95,A0_to_correct,fresh permutation,True
+confirm,N999,A0_to_correct,fresh permutation,True
+confirm,C1575,entered,memoized independent recursion,True
+confirm,C2404,entered,memoized independent recursion,True
+confirm,C341,common,memoized independent recursion,True
+confirm,C5435,common,memoized independent recursion,True
+confirm,N1294,third_cheaper,fresh permutation,True
+confirm,C2881,third_cheaper,memoized independent recursion,True
+confirm,N503,view,fresh permutation,True
+confirm,N1109,view,fresh permutation,True
+confirm,N1914,ordinary,fresh permutation,True
+confirm,N1298,ordinary,fresh permutation,True
+confirm,N408,short,fresh permutation,True
+confirm,N396,short,fresh permutation,True
+confirm,C5334,restore_gain,memoized independent recursion,True
+confirm,C2778,restore_gain,memoized independent recursion,True
+confirm,C3305,restore_harm,memoized independent recursion,True
+confirm,N1893,restore_harm,fresh permutation,True
+confirm,N91,natural_L,fresh permutation,True
+confirm,N1631,natural_L,fresh permutation,True
+confirm,N2002,natural_P,fresh permutation,True
+confirm,N1480,natural_P,memoized independent recursion,True
+confirm,N1752,new,fresh prefix permutation,True
+replica,C1265,A2k,memoized independent recursion,True
+replica,C2400,A2k,memoized independent recursion,True
+replica,C2008,A3,memoized independent recursion,True
+replica,N99,A3,fresh permutation,True
+replica,N73,A1,fresh permutation,True
+replica,N447,A1,fresh permutation,True
+replica,C1901,A2n,memoized independent recursion,True
+replica,C1773,A2n,memoized independent recursion,True
+replica,C1042,A4,memoized independent recursion,True
+replica,C1065,A4,memoized independent recursion,True
+replica,N993,A0_to_correct,fresh permutation,True
+replica,N999,A0_to_correct,fresh permutation,True
+replica,C885,entered,memoized independent recursion,True
+replica,C2020,entered,memoized independent recursion,True
+replica,C2781,common,memoized independent recursion,True
+replica,N689,common,fresh permutation,True
+replica,N822,third_cheaper,fresh permutation,True
+replica,C1170,third_cheaper,memoized independent recursion,True
+replica,N498,view,fresh permutation,True
+replica,N1101,view,fresh permutation,True
+replica,N532,ordinary,fresh permutation,True
+replica,C1838,ordinary,memoized independent recursion,True
+replica,N668,short,memoized independent recursion,True
+replica,C891,short,memoized independent recursion,True
+replica,C2270,restore_gain,memoized independent recursion,True
+replica,C1906,restore_gain,memoized independent recursion,True
+replica,C2778,restore_harm,memoized independent recursion,True
+replica,N996,restore_harm,fresh permutation,True
+replica,N694,natural_L,fresh permutation,True
+replica,N1059,natural_L,memoized independent recursion,True
+replica,N547,natural_P,memoized independent recursion,True
+replica,N753,natural_P,memoized independent recursion,True
+replica,N676,new,fresh prefix permutation,True

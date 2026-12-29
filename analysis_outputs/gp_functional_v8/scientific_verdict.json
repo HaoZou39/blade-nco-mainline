@@ -1,0 +1,927 @@
+{
+  "analysis": "GP_FUNCTIONAL_V8",
+  "tests": [
+    {
+      "test": "H01",
+      "model": "LEHD",
+      "measure": "方向正确仍选 n 与反向的成本份额差",
+      "verdict": "SUPPORTED",
+      "confirm": {
+        "holm": 0.0011998800119988,
+        "p": 9.999000099990002e-05,
+        "parts": [
+          {
+            "arm": "A2n-A1",
+            "theta": 0.3736567402304422,
+            "lo": 0.2237203190268029,
+            "hi": 0.53691939996805,
+            "p": 9.999000099990002e-05,
+            "n": 338,
+            "roots": 338,
+            "blocks": 32,
+            "positive": 338,
+            "den": 126.08720501471704,
+            "nonzero": 313,
+            "nzblocks": 32,
+            "status": "ESTIMABLE"
+          }
+        ]
+      },
+      "replica": {
+        "holm": 0.0011998800119988,
+        "p": 9.999000099990002e-05,
+        "parts": [
+          {
+            "arm": "A2n-A1",
+            "theta": 0.3912935395533579,
+            "lo": 0.2242237007893468,
+            "hi": 0.6020658226056429,
+            "p": 9.999000099990002e-05,
+            "n": 158,
+            "roots": 158,
+            "blocks": 20,
+            "positive": 158,
+            "den": 57.473726382375375,
+            "nonzero": 145,
+            "nzblocks": 20,
+            "status": "ESTIMABLE"
+          }
+        ]
+      }
+    },
+    {
+      "test": "H02",
+      "model": "POMO",
+      "measure": "方向正确仍选 n 与反向的成本份额差",
+      "verdict": "INCONCLUSIVE",
+      "confirm": {
+        "holm": 1.0,
+        "p": 0.4780521947805219,
+        "parts": [
+          {
+            "arm": "A2n-A1",
+            "theta": 0.048465176626151,
+            "lo": -0.081356818596154,
+            "hi": 0.1902397231523113,
+            "p": 0.4780521947805219,
+            "n": 367,
+            "roots": 367,
+            "blocks": 32,
+            "positive": 367,
+            "den": 193.380632949316,
+            "nonzero": 351,
+            "nzblocks": 32,
+            "status": "ESTIMABLE"
+          }
+        ]
+      },
+      "replica": {
+        "holm": 0.1951804819518048,
+        "p": 0.0243975602439756,
+        "parts": [
+          {
+            "arm": "A2n-A1",
+            "theta": 0.1329898664611472,
+            "lo": 0.0302034842028871,
+            "hi": 0.2574522791793833,
+            "p": 0.0243975602439756,
+            "n": 196,
+            "roots": 196,
+            "blocks": 20,
+            "positive": 196,
+            "den": 94.6452155366799,
+            "nonzero": 185,
+            "nzblocks": 20,
+            "status": "ESTIMABLE"
+          }
+        ]
+      }
+    },
+    {
+      "test": "H03",
+      "model": "LEHD",
+      "measure": "自然 A2n 在 B5 损失中超过一成",
+      "verdict": "SUPPORTED",
+      "confirm": {
+        "holm": 0.0011998800119988,
+        "p": 9.999000099990002e-05,
+        "parts": [
+          {
+            "arm": "A2n/B5",
+            "theta": 0.2093272686564039,
+            "lo": 0.1688553893114873,
+            "hi": 0.2470733643422089,
+            "p": 9.999000099990002e-05,
+            "n": 2400,
+            "roots": 339,
+            "blocks": 30,
+            "positive": 339,
+            "den": 232.53977283738027,
+            "nonzero": 150,
+            "nzblocks": 23,
+            "status": "ESTIMABLE"
+          }
+        ]
+      },
+      "replica": {
+        "holm": 0.0011998800119988,
+        "p": 9.999000099990002e-05,
+        "parts": [
+          {
+            "arm": "A2n/B5",
+            "theta": 0.1276739785838415,
+            "lo": 0.0865102966095432,
+            "hi": 0.1651217099199262,
+            "p": 9.999000099990002e-05,
+            "n": 1200,
+            "roots": 162,
+            "blocks": 19,
+            "positive": 162,
+            "den": 127.25934375494256,
+            "nonzero": 64,
+            "nzblocks": 14,
+            "status": "ESTIMABLE"
+          }
+        ]
+      }
+    },
+    {
+      "test": "H04",
+      "model": "POMO",
+      "measure": "自然 A2n 在 B5 损失中超过一成",
+      "verdict": "INCONCLUSIVE",
+      "confirm": {
+        "holm": 1.0,
+        "p": 0.2796720327967203,
+        "parts": [
+          {
+            "arm": "A2n/B5",
+            "theta": 0.0115677628439768,
+            "lo": -0.0237096920229609,
+            "hi": 0.0524079499349915,
+            "p": 0.2796720327967203,
+            "n": 2400,
+            "roots": 344,
+            "blocks": 30,
+            "positive": 344,
+            "den": 195.9073005828882,
+            "nonzero": 75,
+            "nzblocks": 25,
+            "status": "ESTIMABLE"
+          }
+        ]
+      },
+      "replica": {
+        "holm": 0.9665033496650336,
+        "p": 0.1610838916108389,
+        "parts": [
+          {
+            "arm": "A2n/B5",
+            "theta": 0.0364381276163015,
+            "lo": -0.0253334723425714,
+            "hi": 0.1088180273703769,
+            "p": 0.1610838916108389,
+            "n": 1200,
+            "roots": 126,
+            "blocks": 22,
+            "positive": 126,
+            "den": 82.56926990622286,
+            "nonzero": 34,
+            "nzblocks": 13,
+            "status": "ESTIMABLE"
+          }
+        ]
+      }
+    },
+    {
+      "test": "H05",
+      "model": "LEHD",
+      "measure": "增强差消息的单步净效应与 A 非劣",
+      "verdict": "LIMITED",
+      "confirm": {
+        "holm": 0.4527547245275472,
+        "p": 0.0565943405659434,
+        "parts": [
+          {
+            "arm": "noop",
+            "theta": 0.0017401805722174,
+            "lo": 2.8860555753576305e-05,
+            "hi": 0.0039772616282655,
+            "p": 0.0565943405659434,
+            "n": 613,
+            "roots": 357,
+            "blocks": 32,
+            "positive": 357,
+            "den": 613.0,
+            "nonzero": 4,
+            "nzblocks": 4,
+            "status": "LIMITED"
+          },
+          {
+            "arm": "ordinary",
+            "theta": 0.002807503660588,
+            "lo": 0.0002793324576944,
+            "hi": 0.0058363737079645,
+            "p": 0.0341965803419658,
+            "n": 613,
+            "roots": 357,
+            "blocks": 32,
+            "positive": 357,
+            "den": 613.0,
+            "nonzero": 9,
+            "nzblocks": 7,
+            "status": "LIMITED"
+          },
+          {
+            "arm": "A_noninferior",
+            "theta": 0.0248939641109298,
+            "lo": 0.0183948635634028,
+            "hi": 0.0320481927710843,
+            "p": 9.999000099990002e-05,
+            "n": 613,
+            "roots": 357,
+            "blocks": 32,
+            "positive": 357,
+            "den": 613.0,
+            "nonzero": 5,
+            "nzblocks": 5,
+            "status": "LIMITED"
+          }
+        ]
+      },
+      "replica": {
+        "holm": 1.0,
+        "p": 0.8207179282071793,
+        "parts": [
+          {
+            "arm": "noop",
+            "theta": -0.0023904873878343,
+            "lo": -0.007547587801449,
+            "hi": 0.0,
+            "p": 0.8207179282071793,
+            "n": 301,
+            "roots": 169,
+            "blocks": 24,
+            "positive": 169,
+            "den": 301.0,
+            "nonzero": 1,
+            "nzblocks": 1,
+            "status": "LIMITED"
+          },
+          {
+            "arm": "ordinary",
+            "theta": -0.0010400672795247,
+            "lo": -0.0071241257795855,
+            "hi": 0.0040112807822485,
+            "p": 0.6127387261273872,
+            "n": 301,
+            "roots": 169,
+            "blocks": 24,
+            "positive": 169,
+            "den": 301.0,
+            "nonzero": 2,
+            "nzblocks": 2,
+            "status": "LIMITED"
+          },
+          {
+            "arm": "A_noninferior",
+            "theta": 0.02,
+            "lo": 0.0107120743034055,
+            "hi": 0.0303092783505154,
+            "p": 9.999000099990002e-05,
+            "n": 301,
+            "roots": 169,
+            "blocks": 24,
+            "positive": 169,
+            "den": 301.0,
+            "nonzero": 2,
+            "nzblocks": 2,
+            "status": "LIMITED"
+          }
+        ]
+      }
+    },
+    {
+      "test": "H06",
+      "model": "POMO",
+      "measure": "增强差消息的单步净效应与 A 非劣",
+      "verdict": "LIMITED",
+      "confirm": {
+        "holm": 1.0,
+        "p": 1.0,
+        "parts": [
+          {
+            "arm": "noop",
+            "theta": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "p": 1.0,
+            "n": 335,
+            "roots": 266,
+            "blocks": 32,
+            "positive": 266,
+            "den": 335.0,
+            "nonzero": 0,
+            "nzblocks": 0,
+            "status": "LIMITED"
+          },
+          {
+            "arm": "ordinary",
+            "theta": 4.122269139918053e-05,
+            "lo": 0.0,
+            "hi": 0.0001255418328975,
+            "p": 0.1497850214978502,
+            "n": 335,
+            "roots": 266,
+            "blocks": 32,
+            "positive": 266,
+            "den": 335.0,
+            "nonzero": 1,
+            "nzblocks": 1,
+            "status": "LIMITED"
+          },
+          {
+            "arm": "A_noninferior",
+            "theta": 0.0259701492537313,
+            "lo": 0.02,
+            "hi": 0.0356739811912225,
+            "p": 0.0001999800019998,
+            "n": 335,
+            "roots": 266,
+            "blocks": 32,
+            "positive": 266,
+            "den": 335.0,
+            "nonzero": 2,
+            "nzblocks": 2,
+            "status": "LIMITED"
+          }
+        ]
+      },
+      "replica": {
+        "holm": 0.9197080291970804,
+        "p": 0.1313868613138686,
+        "parts": [
+          {
+            "arm": "noop",
+            "theta": 0.0071725945856181,
+            "lo": 0.0,
+            "hi": 0.0210114829625754,
+            "p": 0.1313868613138686,
+            "n": 166,
+            "roots": 124,
+            "blocks": 24,
+            "positive": 124,
+            "den": 166.0,
+            "nonzero": 2,
+            "nzblocks": 1,
+            "status": "LIMITED"
+          },
+          {
+            "arm": "ordinary",
+            "theta": 0.0051695352662556,
+            "lo": -0.0013250034097292,
+            "hi": 0.0120204408876082,
+            "p": 0.0696930306969303,
+            "n": 166,
+            "roots": 124,
+            "blocks": 24,
+            "positive": 124,
+            "den": 166.0,
+            "nonzero": 4,
+            "nzblocks": 4,
+            "status": "LIMITED"
+          },
+          {
+            "arm": "A_noninferior",
+            "theta": 0.0260240963855421,
+            "lo": 0.02,
+            "hi": 0.039108280254777,
+            "p": 0.0004999500049995,
+            "n": 166,
+            "roots": 124,
+            "blocks": 24,
+            "positive": 124,
+            "den": 166.0,
+            "nonzero": 1,
+            "nzblocks": 1,
+            "status": "LIMITED"
+          }
+        ]
+      }
+    },
+    {
+      "test": "H07",
+      "model": "LEHD",
+      "measure": "抹平损伤是否有额外职责效应",
+      "verdict": "INCONCLUSIVE",
+      "confirm": {
+        "holm": 1.0,
+        "p": 0.3087691230876912,
+        "parts": [
+          {
+            "arm": "role_interaction",
+            "theta": 0.0024663691545194,
+            "lo": -0.0075089210964932,
+            "hi": 0.0129384258767445,
+            "p": 0.3087691230876912,
+            "n": 605,
+            "roots": 354,
+            "blocks": 32,
+            "positive": 354,
+            "den": 605.0,
+            "nonzero": 69,
+            "nzblocks": 16,
+            "status": "ESTIMABLE"
+          },
+          {
+            "arm": "erasure_damage",
+            "theta": 0.0017403241680965,
+            "lo": -0.0043533233038169,
+            "hi": 0.0082936279840165,
+            "p": 0.2892710728927107,
+            "n": 605,
+            "roots": 354,
+            "blocks": 32,
+            "positive": 354,
+            "den": 605.0,
+            "nonzero": 31,
+            "nzblocks": 12,
+            "status": "ESTIMABLE"
+          }
+        ]
+      },
+      "replica": {
+        "holm": 1.0,
+        "p": 0.5216478352164784,
+        "parts": [
+          {
+            "arm": "role_interaction",
+            "theta": -0.0001201399824697,
+            "lo": -0.0037861926561196,
+            "hi": 0.0037368734430701,
+            "p": 0.5216478352164784,
+            "n": 287,
+            "roots": 165,
+            "blocks": 24,
+            "positive": 165,
+            "den": 287.0,
+            "nonzero": 18,
+            "nzblocks": 10,
+            "status": "LIMITED"
+          },
+          {
+            "arm": "erasure_damage",
+            "theta": 0.0035487683973347,
+            "lo": -0.0004970942384479,
+            "hi": 0.0085867646142914,
+            "p": 0.0773922607739226,
+            "n": 287,
+            "roots": 165,
+            "blocks": 24,
+            "positive": 165,
+            "den": 287.0,
+            "nonzero": 10,
+            "nzblocks": 7,
+            "status": "LIMITED"
+          }
+        ]
+      }
+    },
+    {
+      "test": "H08",
+      "model": "POMO",
+      "measure": "抹平损伤是否有额外职责效应",
+      "verdict": "LIMITED",
+      "confirm": {
+        "holm": 1.0,
+        "p": 0.98000199980002,
+        "parts": [
+          {
+            "arm": "role_interaction",
+            "theta": -0.0036911423065682,
+            "lo": -0.0144226992882277,
+            "hi": 0.0065698841452625,
+            "p": 0.7596240375962404,
+            "n": 335,
+            "roots": 266,
+            "blocks": 32,
+            "positive": 266,
+            "den": 335.0,
+            "nonzero": 23,
+            "nzblocks": 17,
+            "status": "LIMITED"
+          },
+          {
+            "arm": "erasure_damage",
+            "theta": -0.0146255603140005,
+            "lo": -0.0285992886310921,
+            "hi": -0.0027287139533531,
+            "p": 0.98000199980002,
+            "n": 335,
+            "roots": 266,
+            "blocks": 32,
+            "positive": 266,
+            "den": 335.0,
+            "nonzero": 12,
+            "nzblocks": 9,
+            "status": "LIMITED"
+          }
+        ]
+      },
+      "replica": {
+        "holm": 1.0,
+        "p": 0.8963103689631037,
+        "parts": [
+          {
+            "arm": "role_interaction",
+            "theta": -0.0159211504048188,
+            "lo": -0.0446927258101697,
+            "hi": 0.0115200354584271,
+            "p": 0.8629137086291371,
+            "n": 166,
+            "roots": 124,
+            "blocks": 24,
+            "positive": 124,
+            "den": 166.0,
+            "nonzero": 13,
+            "nzblocks": 8,
+            "status": "LIMITED"
+          },
+          {
+            "arm": "erasure_damage",
+            "theta": -0.0062825434907073,
+            "lo": -0.0176286215133802,
+            "hi": 0.0007934361025797,
+            "p": 0.8963103689631037,
+            "n": 166,
+            "roots": 124,
+            "blocks": 24,
+            "positive": 124,
+            "den": 166.0,
+            "nonzero": 4,
+            "nzblocks": 3,
+            "status": "LIMITED"
+          }
+        ]
+      }
+    },
+    {
+      "test": "H09",
+      "model": "LEHD",
+      "measure": "响应强度减去视角波动",
+      "verdict": "POSITIVE",
+      "confirm": {
+        "holm": 0.0011998800119988,
+        "p": 9.999000099990002e-05,
+        "parts": [
+          {
+            "arm": "response-orientation",
+            "theta": 0.1077403565305122,
+            "lo": 0.0811209203528981,
+            "hi": 0.1323628838660454,
+            "p": 9.999000099990002e-05,
+            "n": 640,
+            "roots": 640,
+            "blocks": 32,
+            "positive": 640,
+            "den": 640.0,
+            "nonzero": 640,
+            "nzblocks": 32,
+            "status": "ESTIMABLE"
+          }
+        ]
+      },
+      "replica": {
+        "holm": 0.0011998800119988,
+        "p": 9.999000099990002e-05,
+        "parts": [
+          {
+            "arm": "response-orientation",
+            "theta": 0.1263164716615718,
+            "lo": 0.0979528020975449,
+            "hi": 0.1553093174142968,
+            "p": 9.999000099990002e-05,
+            "n": 340,
+            "roots": 340,
+            "blocks": 20,
+            "positive": 340,
+            "den": 340.0,
+            "nonzero": 340,
+            "nzblocks": 20,
+            "status": "ESTIMABLE"
+          }
+        ]
+      }
+    },
+    {
+      "test": "H10",
+      "model": "POMO",
+      "measure": "响应强度减去视角波动",
+      "verdict": "NEGATIVE",
+      "confirm": {
+        "holm": 0.0011998800119988,
+        "p": 9.999000099990002e-05,
+        "parts": [
+          {
+            "arm": "response-orientation",
+            "theta": -0.7556383387175115,
+            "lo": -0.7891553656294925,
+            "hi": -0.7234663446960703,
+            "p": 9.999000099990002e-05,
+            "n": 640,
+            "roots": 640,
+            "blocks": 32,
+            "positive": 640,
+            "den": 640.0,
+            "nonzero": 640,
+            "nzblocks": 32,
+            "status": "ESTIMABLE"
+          }
+        ]
+      },
+      "replica": {
+        "holm": 0.0011998800119988,
+        "p": 9.999000099990002e-05,
+        "parts": [
+          {
+            "arm": "response-orientation",
+            "theta": -0.789906403772898,
+            "lo": -0.8321169080354393,
+            "hi": -0.7490674573327664,
+            "p": 9.999000099990002e-05,
+            "n": 340,
+            "roots": 340,
+            "blocks": 20,
+            "positive": 340,
+            "den": 340.0,
+            "nonzero": 340,
+            "nzblocks": 20,
+            "status": "ESTIMABLE"
+          }
+        ]
+      }
+    },
+    {
+      "test": "H11",
+      "model": "LEHD",
+      "measure": "首次触发的全图净节省",
+      "verdict": "LIMITED",
+      "confirm": {
+        "holm": 0.5165483451654834,
+        "p": 0.0737926207379262,
+        "parts": [
+          {
+            "arm": "ordinary",
+            "theta": 0.0054510115383952,
+            "lo": 0.0004026531376028,
+            "hi": 0.0145378156807613,
+            "p": 0.0713928607139286,
+            "n": 2400,
+            "roots": 357,
+            "blocks": 32,
+            "positive": 2400,
+            "den": 2400.0,
+            "nonzero": 7,
+            "nzblocks": 6,
+            "status": "LIMITED"
+          },
+          {
+            "arm": "noop",
+            "theta": 0.0005825402012305,
+            "lo": 0.0,
+            "hi": 0.0014816183445293,
+            "p": 0.0737926207379262,
+            "n": 2400,
+            "roots": 357,
+            "blocks": 32,
+            "positive": 2400,
+            "den": 2400.0,
+            "nonzero": 3,
+            "nzblocks": 3,
+            "status": "LIMITED"
+          }
+        ]
+      },
+      "replica": {
+        "holm": 1.0,
+        "p": 1.0,
+        "parts": [
+          {
+            "arm": "ordinary",
+            "theta": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "p": 1.0,
+            "n": 1200,
+            "roots": 169,
+            "blocks": 24,
+            "positive": 1200,
+            "den": 1200.0,
+            "nonzero": 0,
+            "nzblocks": 0,
+            "status": "LIMITED"
+          },
+          {
+            "arm": "noop",
+            "theta": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "p": 1.0,
+            "n": 1200,
+            "roots": 169,
+            "blocks": 24,
+            "positive": 1200,
+            "den": 1200.0,
+            "nonzero": 0,
+            "nzblocks": 0,
+            "status": "LIMITED"
+          }
+        ]
+      }
+    },
+    {
+      "test": "H12",
+      "model": "POMO",
+      "measure": "首次触发的全图净节省",
+      "verdict": "LIMITED",
+      "confirm": {
+        "holm": 1.0,
+        "p": 1.0,
+        "parts": [
+          {
+            "arm": "ordinary",
+            "theta": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "p": 1.0,
+            "n": 2400,
+            "roots": 266,
+            "blocks": 32,
+            "positive": 2400,
+            "den": 2400.0,
+            "nonzero": 0,
+            "nzblocks": 0,
+            "status": "LIMITED"
+          },
+          {
+            "arm": "noop",
+            "theta": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "p": 1.0,
+            "n": 2400,
+            "roots": 266,
+            "blocks": 32,
+            "positive": 2400,
+            "den": 2400.0,
+            "nonzero": 0,
+            "nzblocks": 0,
+            "status": "LIMITED"
+          }
+        ]
+      },
+      "replica": {
+        "holm": 1.0,
+        "p": 1.0,
+        "parts": [
+          {
+            "arm": "ordinary",
+            "theta": 0.0004490774904385,
+            "lo": -0.0003524334080774,
+            "hi": 0.001559045654638,
+            "p": 0.2053794620537946,
+            "n": 1200,
+            "roots": 124,
+            "blocks": 24,
+            "positive": 1200,
+            "den": 1200.0,
+            "nonzero": 3,
+            "nzblocks": 3,
+            "status": "LIMITED"
+          },
+          {
+            "arm": "noop",
+            "theta": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "p": 1.0,
+            "n": 1200,
+            "roots": 124,
+            "blocks": 24,
+            "positive": 1200,
+            "den": 1200.0,
+            "nonzero": 0,
+            "nzblocks": 0,
+            "status": "LIMITED"
+          }
+        ]
+      }
+    }
+  ],
+  "levels": [
+    {
+      "level": "I",
+      "question": "动态职责真值",
+      "model": "LEHD",
+      "observation": "确认证书、四格和禁用后唯一最优",
+      "limit": "模型没有得到禁令",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "level": "I",
+      "question": "动态职责真值",
+      "model": "POMO",
+      "observation": "确认证书、四格和禁用后唯一最优",
+      "limit": "模型没有得到禁令",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "level": "II",
+      "question": "受控行为",
+      "model": "LEHD",
+      "observation": "同图合法单交换与 D4 配对",
+      "limit": "仅对指定构造和已配对状态",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "level": "II",
+      "question": "受控行为",
+      "model": "POMO",
+      "observation": "同图合法单交换与 D4 配对",
+      "limit": "仅对指定构造和已配对状态",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "level": "III",
+      "question": "自然代价",
+      "model": "LEHD",
+      "observation": "完整原生轨迹、逐步差额和覆盖界",
+      "limit": "已识别损失不等于可挽回损失",
+      "verdict": "SUPPORTED_B5_GT_10_PERCENT"
+    },
+    {
+      "level": "III",
+      "question": "自然代价",
+      "model": "POMO",
+      "observation": "完整原生轨迹、逐步差额和覆盖界",
+      "limit": "已识别损失不等于可挽回损失",
+      "verdict": "SUPPORTED_LOWER_BOUND_ONLY"
+    },
+    {
+      "level": "IV",
+      "question": "原生消息有功能",
+      "model": "LEHD",
+      "observation": "局部操作改变分差并有实际改选",
+      "limit": "相对强对照的净作用仍不确定",
+      "verdict": "PARTIAL"
+    },
+    {
+      "level": "IV",
+      "question": "原生消息有功能",
+      "model": "POMO",
+      "observation": "局部操作改变分差并有实际改选",
+      "limit": "相对强对照的净作用仍不确定",
+      "verdict": "PARTIAL"
+    },
+    {
+      "level": "V",
+      "question": "职责特异性知识利用",
+      "model": "LEHD",
+      "observation": "普通反转交互、独立恢复和选择性",
+      "limit": "匹配失衡，损伤和恢复缺乏一致特异性",
+      "verdict": "INCONCLUSIVE"
+    },
+    {
+      "level": "V",
+      "question": "职责特异性知识利用",
+      "model": "POMO",
+      "observation": "普通反转交互、独立恢复和选择性",
+      "limit": "匹配失衡，损伤和恢复缺乏一致特异性",
+      "verdict": "INCONCLUSIVE"
+    },
+    {
+      "level": "VI",
+      "question": "自然成本因果作用",
+      "model": "LEHD",
+      "observation": "首次触发、同受体闭环与等剂量对照",
+      "limit": "有个案，跨批主效应缺少非零图",
+      "verdict": "LIMITED"
+    },
+    {
+      "level": "VI",
+      "question": "自然成本因果作用",
+      "model": "POMO",
+      "observation": "首次触发、同受体闭环与等剂量对照",
+      "limit": "有个案，跨批主效应缺少非零图",
+      "verdict": "LIMITED"
+    }
+  ],
+  "conclusion": "LEHD 的更新不足负担与两模型的视角相对响应可重复。指定内部消息的职责特异性与真实净修复未确立。",
+  "both_batches": [
+    1,
+    3,
+    9,
+    10
+  ],
+  "strict_causal_chain": false
+}

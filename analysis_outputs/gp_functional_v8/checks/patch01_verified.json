@@ -1,0 +1,37 @@
+{
+  "rows": [
+    {
+      "i": 1933,
+      "k": "P",
+      "j": 84,
+      "kind": "B7",
+      "T": 7245,
+      "T0": -64524.0,
+      "edge": "[1, 20]"
+    },
+    {
+      "i": 1933,
+      "k": "P",
+      "j": 84,
+      "kind": "B6_tied_ban",
+      "T": 7245,
+      "T0": 0.0,
+      "edge": "[20, 56]"
+    }
+  ],
+  "n": 77549,
+  "strict": 51105,
+  "prior": {
+    "schedule": "resume",
+    "task": "prior_confirm",
+    "step": 21,
+    "total": 116,
+    "started": 1798561822.3215342,
+    "attempt": 1,
+    "rc": 0,
+    "wall": 44.79510498046875,
+    "log": "prior_confirm.log",
+    "utc": "2026-12-29T16:31:07+00:00",
+    "sha": "6f21ba892cec02af89a86e01546f84e3ab5c71b8b8dc65baf1d5cd3cf4425b40"
+  }
+}

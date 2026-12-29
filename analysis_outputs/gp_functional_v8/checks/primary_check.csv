@@ -1,0 +1,15 @@
+phase,source,field,max_error,n,passed,tolerance
+confirm,本机,theta,1.1102230246251565e-16,20,True,
+confirm,本机,lo,1.1102230246251565e-16,20,True,
+confirm,本机,hi,2.220446049250313e-16,20,True,
+confirm,本机,p,0.0,20,True,
+confirm,本机,p_joint,0.0,20,True,
+confirm,本机,holm,0.0,20,True,
+confirm,独立最小包,6 fields,,20,True,2e-10
+replica,本机,theta,0.0,20,True,
+replica,本机,lo,0.0,20,True,
+replica,本机,hi,1.1102230246251565e-16,20,True,
+replica,本机,p,0.0,20,True,
+replica,本机,p_joint,0.0,20,True,
+replica,本机,holm,0.0,20,True,
+replica,独立最小包,6 fields,,20,True,2e-10
