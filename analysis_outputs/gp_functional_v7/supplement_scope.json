@@ -1,0 +1,28 @@
+{
+  "when": "2026-12-29T06:15:29+00:00",
+  "inputs": {
+    "run/confirm/primary.csv": "30caac62f5e29aecc2aa11599e315378f5c4bffc2259ce8d374c6be8e4e48387",
+    "run/confirm/selection.csv": "4cb80c5a84a07beb00e09c4d3a8fd3f0db113df54d2015ba0bf9668faf396747",
+    "run/confirm/geometry.csv": "22220b3cb3476cf3808cbe8625b1d95b1b1551682a8c8b783e56a4b2196be38f",
+    "run/replica/primary.csv": "28bd239bfbfc3f96e96dc3dbbf98ec2d666637d9c334d974862691af25d605fb",
+    "run/replica/selection.csv": "49fb6823031303e9f794739cc971e41a6e070a85acbdc9258ffbe5e66e18f5c9",
+    "run/replica/geometry.csv": "da8d0338b494eb078d821db31cac4e659afb2f6312d3d1efe7a2b3a3eb8c9707",
+    "run/ood/primary.csv": "4c78e00bbf86a15953fa001f133b24fb066fc7f4c4822641620bce6f139e8b6f",
+    "run/ood/selection.csv": "b47646e6bd04aedb67c35344d74c7b60be20468b367ee309bead479880b45780",
+    "run/ood/geometry.csv": "0f649f179d8e97d8ac414debba96a95514095298d9fb3d731e82c5c741d007f9",
+    "design_lock.json": "57ec8e30be6f37e917c90d2e0d82f6cdced85d6c165d3474a36a43b73dd682f0",
+    "confirm_lock.json": "bd6a282d24b891cf305f5912f02a1d8d0e945835209e146c298d96579a4ca090",
+    "replication_lock.json": "cf91f8ef7426391e1f4d63c3dd7d809680a466ae2bff16045b1f5bb371886298"
+  },
+  "plan": {
+    "category": "Post-lock descriptive audit, kept separate from all confirmatory decisions",
+    "scope": "All C1 E1 and S1 roots already selected in confirm, replica, ood. No opportunity to choose on neural scores. Never augment the formal sample.",
+    "geometry": "In each original treatment, also displace the two exchange cities by one quarter of their nearest moved neighbour displacement, capped at 0.05. Single proposal, both physical prefixes retained. Protect local kNN in full and legal sets and retain strict role reversal. No matching on price, waiting, margin or related quantities. Estimate high minus low response for threshold crossings and separately positive dose pairs.",
+    "C2": "Replace one further common remote node on B; exactly two differences from A.",
+    "C3": "Replace two further common remote nodes on B; exactly three differences from A.",
+    "C4": "Change only return city by swapping the start of A with a remote visited city in the prefix. Fixed legal set and c.",
+    "rule": "Up to 6 attempts per auxiliary type. Take first strict E1 or S1 of original type. Preserve physical alternative j, n, c, and original kNN protection. No model scores. Recompute all legal costs, role prices, waiting, both frozen models, full suffixes. Do not pool types or treat repeated variants as roots.",
+    "stats": "10,000 whole block draws. Equal models and model specific. Descriptive intervals only. Report attempts, rejections, numerators and denominator support."
+  },
+  "code": "fb0a9d2512644ecafb5f1f950c318c442e90adfc512582c9f1dddb0a280d2c64"
+}

@@ -1,0 +1,20 @@
+{
+  "design_sha": "57ec8e30be6f37e917c90d2e0d82f6cdced85d6c165d3474a36a43b73dd682f0",
+  "tag": "replica",
+  "blocks": [
+    24,
+    50
+  ],
+  "challenge": [
+    24,
+    125,
+    17,
+    9
+  ],
+  "root_salt": "GPF7-20261229-roles-r1/replica",
+  "ood": [
+    32,
+    24
+  ],
+  "timestamp": "2026-12-29T04:18:53+00:00"
+}
