@@ -1,0 +1,52 @@
+{
+  "status": "GP_FUNCTIONAL_V7_COMPLETE",
+  "wallclock_hours": 2.9035172790288923,
+  "local_deadline_utc": "2027-01-01T03:26:06+00:00",
+  "ended_at": "2026-12-29T06:20:18+00:00",
+  "data_phases": [
+    "confirm",
+    "replica",
+    "ood"
+  ],
+  "tracks": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "tasks_remaining": [],
+  "protocol": {
+    "parts": 8,
+    "chapters": 18,
+    "tracks": 6,
+    "primary": 8,
+    "secondary": 12,
+    "tables": 24,
+    "answers": 30,
+    "levels": 6,
+    "core": 7,
+    "end": true,
+    "lines": 1504,
+    "unique_graphs": 20392,
+    "overlap": 0,
+    "received_files": 36,
+    "historical_hashes": 96,
+    "historical_inventories": 32,
+    "implementation": 40,
+    "repairs": 2,
+    "when": "2026-12-29T06:20:18+00:00",
+    "main_lock": "57ec8e30be6f37e917c90d2e0d82f6cdced85d6c165d3474a36a43b73dd682f0",
+    "intake": "747291fd84822d6e0f824ac1c31528175453eef3e5c26de98860c5a719490a5f",
+    "casebook": 33,
+    "extra_joint_case": 1,
+    "all_tsplib_tours": 92
+  },
+  "evidence_scope": [
+    "C1 端点为主，C0 镜像和 S1 单列。E1 长余程在设计内无命中。未放松条件或追加正式样本。",
+    "H6 识别已访问区域几何变化的条件作用。允许改变未来价格的联合操作与 C2 至 C4 为主检验后补充。",
+    "单个资源价格、对照匹配与 OOD 支持有限。POMO 多快照，LEHD 单检查点。",
+    "完整因果链未确立，科学判断另见 scientific_conclusions.json。"
+  ]
+}

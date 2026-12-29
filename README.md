@@ -77,3 +77,11 @@ The compact audit bundle is in
 It contains the frozen protocol, GAP summaries, compute/data accounting, final
 report, and 40/40 strict verification. Checkpoints, Parquet data, runtime logs,
 and generated evaluation work are intentionally excluded from version control.
+
+## GP Functional V7
+
+[Research report, result tables, and reproducible checks](analysis_outputs/gp_functional_v7/README.md)
+for dynamic structural roles and future node value in frozen POMO and LEHD.
+The [V7 implementation](pomo_lehd_interpretability/gpf7/) accompanies the
+paired confirmation and replication results. The statistical replay and exact
+case checks run without the original checkpoints.

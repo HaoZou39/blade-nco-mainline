@@ -1,0 +1,13 @@
+phase,panel,n,blocks,duplicated
+pilot,natural,128,8,0
+pilot,swap,128,8,0
+dev,natural,2000,40,0
+dev,swap,2000,40,0
+cal,natural,1000,20,0
+cal,swap,1000,20,0
+confirm,natural,2400,32,0
+confirm,swap,6000,40,0
+replica,natural,1200,24,0
+replica,swap,3000,24,0
+ood,natural,768,32,0
+ood,swap,768,16,0
