@@ -1,0 +1,23 @@
+{
+  "active": [
+    11,
+    23,
+    36,
+    37,
+    38,
+    39,
+    50,
+    53,
+    55,
+    77
+  ],
+  "extractor": "730b8a4499fd5bfe7555e1b096f46e16bc62fa6888c400e928248a4f798d734a",
+  "f85": "27c0de21b6bc376b9c90478f55d96b1f81d1cee50de0a25f2efea0e4239c2bc6",
+  "gp": "1ff324514cdac1294c22ed4abc8c7e280b4ee7e8c0205e92ab9ab0965f254265",
+  "new_n": 1440,
+  "original_n": 128,
+  "presolve": "5ab737588fa8bd36e72a1c7f84e07439a3405d05f36559fe2776e5e4a7cc5d23",
+  "seconds_full": 28.23471426218748,
+  "seconds_replay_with_symmetry": 35.634623028337955,
+  "symmetry": "55f04e79d16fb4ff07767965b6cd8f69c27c56697206cca3762997e213ad8abc"
+}

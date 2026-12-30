@@ -1,0 +1,28 @@
+{
+  "L": {
+    "eager": true,
+    "estimate_bytes": 128243632,
+    "estimate_seconds": 1509.9190865159035,
+    "n_reference": 128,
+    "peak_bytes": 235918336,
+    "shared_errors": [
+      0,
+      0
+    ],
+    "tours_s": 746.000239389739,
+    "vendor_errors": 0
+  },
+  "P": {
+    "eager": true,
+    "estimate_bytes": 128242048,
+    "estimate_seconds": 79.6491693854332,
+    "n_reference": 128,
+    "peak_bytes": 235918336,
+    "shared_errors": [
+      0,
+      0
+    ],
+    "tours_s": 14142.018161535329,
+    "vendor_errors": 0
+  }
+}

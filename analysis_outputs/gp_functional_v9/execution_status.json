@@ -1,0 +1,54 @@
+{
+  "blocks": {
+    "confirm9": {
+      "L": 64,
+      "P": 64
+    },
+    "dev9": {
+      "L": 48,
+      "P": 48
+    },
+    "replica9": {
+      "L": 64,
+      "P": 64
+    },
+    "smoke": {
+      "L": 4,
+      "P": 4
+    }
+  },
+  "code": {
+    "__init__.py": "1f6fd806780ef3b71c9630125c09113cc96eaa0edf93f2b0a660937d18c2abb8",
+    "audit.py": "12f9f84c2adb35a32d8a536c2a00eb85ab9e66b7260bffcd27f22e6b3c54bb4e",
+    "base.py": "fbff028d8a9267dd988e433f980edda314159bc2981b9bf6317d67a81e61e3df",
+    "completion.py": "ad00b816610302a7d5a36bad50163c267eac29f35573a5c3fbbe0b5b9b23d7b1",
+    "figures.py": "5d3bf8fc739afcba5d84f4753b534c07cb667806323e04a6a9c2d68ff36bbb71",
+    "inference.py": "f50c7740928142ea515de113c792d004d938a035468f38415d4ff5cc561a6429",
+    "monitor.py": "7a744b8bf71067d9bcc5c0088c4e96e2fd876276d3ffb304f4724346b44ddb00",
+    "panels.py": "c326f459faee17024521d7d1bf61ebbb4a0f6e6e6b08a8de3db64c44bbcfa051",
+    "precision.py": "5ee04708369c1259b141336f21af651a6b57417ddee6193562a74148c4d9c8ee",
+    "quality.py": "28a912e14a8b8767325b52b749a57ab814abe5c587d7571431b262f9c1035e96",
+    "recompute.py": "40a5837eb8122d6b5494221609911f8a3edb444fd3e34ddc565e3be5745ccdc5",
+    "report.py": "5af3ae8a656f7acbd0b57a1ff20fa134f94c299ca39e214114066d52f578e281",
+    "run.py": "fa09cbeabf97cfc61669accc217c7ebca099bc040163a95671eb36424ae90b09",
+    "scoring.py": "6d065e7e4fd48fc2e038f4df8f051a2d48bec4c8188c61183f730e69155f3cf8",
+    "statistics.py": "d57c210dfc25da923f0248a5ee8706a4d1bb11cd16e616813a7d3269e2515504",
+    "supplement.py": "58ec297edf8d202d0a173c11dfb01eb3d598c57c7cbe4b570d50bdfdc8599d8d",
+    "tests/test_v9.py": "34f404170cf47103ca4b79a8eb71c9e2fce2e8623d09549bbaa7fd64f6f9d601",
+    "timing.py": "0123b43b2c3e61860b4183df33a9b80e4cb93570d16635cc888b10051871c087",
+    "timing_check.py": "0208d7ea261f1f4a7a48e3bbcb459186ce15bb21ffdbff9048124eec18dc3edd"
+  },
+  "matrices_per_model": 1408,
+  "official_per_model": 1024,
+  "online_replay": "verified",
+  "protocol": "6bebfbfc5fcca0509eceb6b0f224863a5c2ec17d2d1b89477f0eb2751a9e91ed",
+  "recompute": true,
+  "remaining": [],
+  "smoke_per_model": 32,
+  "stage": "complete",
+  "started": "2026-12-29T16:58:38.965379+00:00",
+  "state": "complete",
+  "tests": "passed",
+  "timed_records": 1640,
+  "updated": "2026-12-29T19:10:41.936866+00:00"
+}

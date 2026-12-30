@@ -1,0 +1,74 @@
+phase,k,path,sha256,keys,source,fields,manifest,duplicates,missing,damaged
+confirm,PL,cd0d22aeb99aab282b23b425ac3ca904f574446e:analysis_outputs/gp_functional_v7/run/confirm/detail_multi.csv,0086569e0e58fbf48054ff1dc3406d537b5fba29290a7553a2f2af7fb8198a5e,2,Git 原版,"k,one,best8,best25,best100,mean100,bestD,worstD,meanD",,0,0,0
+confirm,PL,cd0d22aeb99aab282b23b425ac3ca904f574446e:analysis_outputs/gp_functional_v7/run/confirm/meta.csv.gz,b7aa2d123f6be89d4fd37160c244d9cbadd73faa151091176d86f723a8afebae,2400,Git 原版,"i,G,GP_P,blockno,H",,0,0,0
+confirm,PL,cd0d22aeb99aab282b23b425ac3ca904f574446e:analysis_outputs/gp_functional_v7/run/confirm/roots.csv.gz,8079924b9c1998b8e62a56c86f71e48bba88340f3cbe4b80ff48ef74cc7db517,4800,Git 原版,"i,k,gap,count,zu,extraU,pair,zb,extraB,stepU,stepB,residual,internal,connection,allocation,order,nullu,nullb",,0,0,0
+confirm,P,analysis_outputs/gp_functional_v7/run/confirm/multi.csv,fac8fd032c70fa4118bd55739ac3e54353fa68f3ac1612bc5c92384de92124e0,192,本机原档,"one,best8,best25,best100,bestD,mean100,meanD,diff,opt",True,0,0,0
+confirm,L,analysis_outputs/gp_functional_v7/run/confirm/multi.csv,fac8fd032c70fa4118bd55739ac3e54353fa68f3ac1612bc5c92384de92124e0,192,本机原档,"one,best8,best25,best100,bestD,mean100,meanD,diff,opt",True,0,0,0
+confirm,P,analysis_outputs/gp_functional_v7/run/confirm/multi_P.npz,948996708204a530abf64e79ad08345d653982fe0a9ce368c36124e69d9681ad,192,本机原档,"tours[108,100]",True,0,0,0
+confirm,L,analysis_outputs/gp_functional_v7/run/confirm/multi_L.npz,c695268457a9000d7881dedcebabd50b210053beb1ce0fa8a964e474471bbea3,192,本机原档,"tours[108,100]",True,0,0,0
+confirm,P,analysis_outputs/gp_functional_v7/run/confirm/views.csv,6af34bdf2d7132c4468adddd28aa811647c823dc405f216bf2f4bcf6a542608e,2400,本机原档,"i,root,family,block,rank_draw,coord,canonical,seed",True,0,0,0
+confirm,L,analysis_outputs/gp_functional_v7/run/confirm/views.csv,6af34bdf2d7132c4468adddd28aa811647c823dc405f216bf2f4bcf6a542608e,2400,本机原档,"i,root,family,block,rank_draw,coord,canonical,seed",True,0,0,0
+confirm,P,analysis_outputs/gp_functional_v7/run/confirm/meta.parquet,477a685fda27c479ef3fb142706ab2e5182be1dccadc77b68ba556d9906650e9,2400,本机原档,"identity,GP,H,h",True,0,0,0
+confirm,L,analysis_outputs/gp_functional_v7/run/confirm/meta.parquet,477a685fda27c479ef3fb142706ab2e5182be1dccadc77b68ba556d9906650e9,2400,本机原档,"identity,GP,H,h",True,0,0,0
+confirm,P,analysis_outputs/gp_functional_v7/run/confirm/roots.parquet,b66725a1abf7e350c675cb56ffe63a44d66a35f2b3afa56007b0260f904cb48d,2400,本机原档,"opt,tour,gap",True,0,0,0
+confirm,L,analysis_outputs/gp_functional_v7/run/confirm/roots.parquet,b66725a1abf7e350c675cb56ffe63a44d66a35f2b3afa56007b0260f904cb48d,2400,本机原档,"opt,tour,gap",True,0,0,0
+confirm,P,analysis_outputs/gp_functional_v7/run/confirm/features.npz,34a49ca76cb73ce037eb492670b47c73f89b7448b6ea0e576a7c9eea3f4070ab,2400,本机原档,f[85],True,0,0,0
+confirm,L,analysis_outputs/gp_functional_v7/run/confirm/features.npz,34a49ca76cb73ce037eb492670b47c73f89b7448b6ea0e576a7c9eea3f4070ab,2400,本机原档,f[85],True,0,0,0
+confirm,P,analysis_outputs/gp_functional_v7/run/confirm/inputs.npz,f85c08357ec2874fc0359645f5a2f748d13fb33fa34c68c1f014296af2b608d4,2400,本机原档,"x[100,2]",True,0,0,0
+confirm,L,analysis_outputs/gp_functional_v7/run/confirm/inputs.npz,f85c08357ec2874fc0359645f5a2f748d13fb33fa34c68c1f014296af2b608d4,2400,本机原档,"x[100,2]",True,0,0,0
+confirm,P,analysis_outputs/gp_functional_v7/run/confirm/identities.json,97c14a584d4d616881693452317bd6dde68906776028f967f6d3161064d2a059,1,本机原档,hashes,True,0,0,0
+confirm,L,analysis_outputs/gp_functional_v7/run/confirm/identities.json,97c14a584d4d616881693452317bd6dde68906776028f967f6d3161064d2a059,1,本机原档,hashes,True,0,0,0
+confirm,P,analysis_outputs/gp_functional_v7/run/confirm/detail_multi.csv,0086569e0e58fbf48054ff1dc3406d537b5fba29290a7553a2f2af7fb8198a5e,1,本机原档,mean_gap,True,0,0,0
+confirm,L,analysis_outputs/gp_functional_v7/run/confirm/detail_multi.csv,0086569e0e58fbf48054ff1dc3406d537b5fba29290a7553a2f2af7fb8198a5e,1,本机原档,mean_gap,True,0,0,0
+confirm,P,analysis_outputs/gp_functional_v7/run/confirm/native.json,ea26a1bec176408ab87ba089730dbdce6500f15c89fe72209f4a5920aa5391a0,1,本机原档,"param,near,tie",True,0,0,0
+confirm,L,analysis_outputs/gp_functional_v7/run/confirm/native.json,ea26a1bec176408ab87ba089730dbdce6500f15c89fe72209f4a5920aa5391a0,1,本机原档,"param,near,tie",True,0,0,0
+confirm,P,analysis_outputs/gp_functional_v7/run/confirm/lines/{i}.json.gz,5ff509b71c066e3510499d5f9b17bf6d3b2c526eef4345a05aee75cf8e102b25,192,本机原档,"opt,w",True,0,0,0
+confirm,L,analysis_outputs/gp_functional_v7/run/confirm/lines/{i}.json.gz,5ff509b71c066e3510499d5f9b17bf6d3b2c526eef4345a05aee75cf8e102b25,192,本机原档,"opt,w",True,0,0,0
+replica,PL,cd0d22aeb99aab282b23b425ac3ca904f574446e:analysis_outputs/gp_functional_v7/run/replica/detail_multi.csv,c123f275a827c427874ece09a268e52bb3c67176e24717dcce12689790dfdeea,2,Git 原版,"k,one,best8,best25,best100,mean100,bestD,worstD,meanD",,0,0,0
+replica,PL,cd0d22aeb99aab282b23b425ac3ca904f574446e:analysis_outputs/gp_functional_v7/run/replica/meta.csv.gz,f9251c166833cf4a3e4720acfb86c42e035042591081b00a6a6d5af55ebf8915,1200,Git 原版,"i,G,GP_P,blockno,H",,0,0,0
+replica,PL,cd0d22aeb99aab282b23b425ac3ca904f574446e:analysis_outputs/gp_functional_v7/run/replica/roots.csv.gz,555353f29ef54ddc564f9da643caa997f90e28fcbcc6db39ccacceadb4e9cada,2400,Git 原版,"i,k,gap,count,zu,extraU,pair,zb,extraB,stepU,stepB,residual,internal,connection,allocation,order,nullu,nullb",,0,0,0
+replica,P,analysis_outputs/gp_functional_v7/run/replica/multi.csv,0e440bce3379298fa0d444f0287e06db4f0a8e4fab2a98e8ec1b37366e2a183e,144,本机原档,"one,best8,best25,best100,bestD,mean100,meanD,diff,opt",True,0,0,0
+replica,L,analysis_outputs/gp_functional_v7/run/replica/multi.csv,0e440bce3379298fa0d444f0287e06db4f0a8e4fab2a98e8ec1b37366e2a183e,144,本机原档,"one,best8,best25,best100,bestD,mean100,meanD,diff,opt",True,0,0,0
+replica,P,analysis_outputs/gp_functional_v7/run/replica/multi_P.npz,c04a6cedc65d704238447e3caadede37219b032fa6157b4daae7d00c223f5c54,144,本机原档,"tours[108,100]",True,0,0,0
+replica,L,analysis_outputs/gp_functional_v7/run/replica/multi_L.npz,870b1cee32e5c60035ecf9c5721c2cda1e416ebebac7e402b6ec4cd325836d79,144,本机原档,"tours[108,100]",True,0,0,0
+replica,P,analysis_outputs/gp_functional_v7/run/replica/views.csv,f4469a70e760e53eafb835241f80ea5d3de8d1ccc6fa50b4514d5512cb1c1109,1200,本机原档,"i,root,family,block,rank_draw,coord,canonical,seed",True,0,0,0
+replica,L,analysis_outputs/gp_functional_v7/run/replica/views.csv,f4469a70e760e53eafb835241f80ea5d3de8d1ccc6fa50b4514d5512cb1c1109,1200,本机原档,"i,root,family,block,rank_draw,coord,canonical,seed",True,0,0,0
+replica,P,analysis_outputs/gp_functional_v7/run/replica/meta.parquet,2ec651b84790d7989c225ba3a9a1ad276cc499311bc142a488e9d8e8f36fe063,1200,本机原档,"identity,GP,H,h",True,0,0,0
+replica,L,analysis_outputs/gp_functional_v7/run/replica/meta.parquet,2ec651b84790d7989c225ba3a9a1ad276cc499311bc142a488e9d8e8f36fe063,1200,本机原档,"identity,GP,H,h",True,0,0,0
+replica,P,analysis_outputs/gp_functional_v7/run/replica/roots.parquet,0603c1dc4035642edcd206b778d351b04ed1d5a6f28a7a5aa4e3218958117d0e,1200,本机原档,"opt,tour,gap",True,0,0,0
+replica,L,analysis_outputs/gp_functional_v7/run/replica/roots.parquet,0603c1dc4035642edcd206b778d351b04ed1d5a6f28a7a5aa4e3218958117d0e,1200,本机原档,"opt,tour,gap",True,0,0,0
+replica,P,analysis_outputs/gp_functional_v7/run/replica/features.npz,1634eae2f6961efb7eb28c67be7170a7637f3ecb06e2a89f5c85249f9928d56e,1200,本机原档,f[85],True,0,0,0
+replica,L,analysis_outputs/gp_functional_v7/run/replica/features.npz,1634eae2f6961efb7eb28c67be7170a7637f3ecb06e2a89f5c85249f9928d56e,1200,本机原档,f[85],True,0,0,0
+replica,P,analysis_outputs/gp_functional_v7/run/replica/inputs.npz,d3f3a4a748e6d59fd13577ccf0c8f9fd2ee4a2f0b42d95afe0bc36bcb3e3f63b,1200,本机原档,"x[100,2]",True,0,0,0
+replica,L,analysis_outputs/gp_functional_v7/run/replica/inputs.npz,d3f3a4a748e6d59fd13577ccf0c8f9fd2ee4a2f0b42d95afe0bc36bcb3e3f63b,1200,本机原档,"x[100,2]",True,0,0,0
+replica,P,analysis_outputs/gp_functional_v7/run/replica/identities.json,9a843281985e31f661ae41d204e28bfd6cbdf215718f84fa3a858bb06099fe36,1,本机原档,hashes,True,0,0,0
+replica,L,analysis_outputs/gp_functional_v7/run/replica/identities.json,9a843281985e31f661ae41d204e28bfd6cbdf215718f84fa3a858bb06099fe36,1,本机原档,hashes,True,0,0,0
+replica,P,analysis_outputs/gp_functional_v7/run/replica/detail_multi.csv,c123f275a827c427874ece09a268e52bb3c67176e24717dcce12689790dfdeea,1,本机原档,mean_gap,True,0,0,0
+replica,L,analysis_outputs/gp_functional_v7/run/replica/detail_multi.csv,c123f275a827c427874ece09a268e52bb3c67176e24717dcce12689790dfdeea,1,本机原档,mean_gap,True,0,0,0
+replica,P,analysis_outputs/gp_functional_v7/run/replica/native.json,1f5f8108e357d09b77e630b668b0413534ebe7af84d6a1b2ed49a85a019fcac5,1,本机原档,"param,near,tie",True,0,0,0
+replica,L,analysis_outputs/gp_functional_v7/run/replica/native.json,1f5f8108e357d09b77e630b668b0413534ebe7af84d6a1b2ed49a85a019fcac5,1,本机原档,"param,near,tie",True,0,0,0
+replica,P,analysis_outputs/gp_functional_v7/run/replica/lines/{i}.json.gz,699537b7e477677c6d924c0194f3496a2c364133dd6f8608cd308cf9ff36db00,144,本机原档,"opt,w",True,0,0,0
+replica,L,analysis_outputs/gp_functional_v7/run/replica/lines/{i}.json.gz,699537b7e477677c6d924c0194f3496a2c364133dd6f8608cd308cf9ff36db00,144,本机原档,"opt,w",True,0,0,0
+ood,PL,cd0d22aeb99aab282b23b425ac3ca904f574446e:analysis_outputs/gp_functional_v7/run/ood/detail_multi.csv,3f58bb0a09b563ce0513ba313760371497c2d7fbb0a89478b855c5815143a4c3,2,Git 原版,"k,one,best8,best25,best100,mean100,bestD,worstD,meanD",,0,0,0
+ood,P,analysis_outputs/gp_functional_v7/run/ood/multi.csv,8416a7f7d5b1d92358d4652f1a6d8f800ccef7601a650cfff22f0016a82b2fa5,192,本机原档,"one,best8,best25,best100,bestD,mean100,meanD,diff,opt",True,0,0,0
+ood,L,analysis_outputs/gp_functional_v7/run/ood/multi.csv,8416a7f7d5b1d92358d4652f1a6d8f800ccef7601a650cfff22f0016a82b2fa5,192,本机原档,"one,best8,best25,best100,bestD,mean100,meanD,diff,opt",True,0,0,0
+ood,P,analysis_outputs/gp_functional_v7/run/ood/multi_P.npz,874e560146d62504fe746b7bf18f20757cf6d7805a36cea626367f66e35ebf3e,192,本机原档,"tours[108,100]",True,0,0,0
+ood,L,analysis_outputs/gp_functional_v7/run/ood/multi_L.npz,fedce7d33faebc39e9c7ebdc94c64658ef027c8a54a3cca2325712fd6166183a,192,本机原档,"tours[108,100]",True,0,0,0
+ood,P,analysis_outputs/gp_functional_v7/run/ood/views.csv,d3d9b1fa442e7b54facbb988a6bca9c398d6814d7cfed3ae1e4f4d4c9a31aab4,768,本机原档,"i,root,family,block,rank_draw,coord,canonical,seed",True,0,0,0
+ood,L,analysis_outputs/gp_functional_v7/run/ood/views.csv,d3d9b1fa442e7b54facbb988a6bca9c398d6814d7cfed3ae1e4f4d4c9a31aab4,768,本机原档,"i,root,family,block,rank_draw,coord,canonical,seed",True,0,0,0
+ood,P,analysis_outputs/gp_functional_v7/run/ood/meta.parquet,c59e5fabb5755b2beb6f048d17a0b1a9560bd1c2348608d95c90ea966b69eab7,768,本机原档,"identity,GP,H,h",True,0,0,0
+ood,L,analysis_outputs/gp_functional_v7/run/ood/meta.parquet,c59e5fabb5755b2beb6f048d17a0b1a9560bd1c2348608d95c90ea966b69eab7,768,本机原档,"identity,GP,H,h",True,0,0,0
+ood,P,analysis_outputs/gp_functional_v7/run/ood/roots.parquet,bbbbf8c32140a15296715e187f108bd11b8336693bd149ba2f1eff2483ce37c4,768,本机原档,"opt,tour,gap",True,0,0,0
+ood,L,analysis_outputs/gp_functional_v7/run/ood/roots.parquet,bbbbf8c32140a15296715e187f108bd11b8336693bd149ba2f1eff2483ce37c4,768,本机原档,"opt,tour,gap",True,0,0,0
+ood,P,analysis_outputs/gp_functional_v7/run/ood/features.npz,d795cc3c17a094578faa302dccb520b60386911b99773055fe5823508c0582df,768,本机原档,f[85],True,0,0,0
+ood,L,analysis_outputs/gp_functional_v7/run/ood/features.npz,d795cc3c17a094578faa302dccb520b60386911b99773055fe5823508c0582df,768,本机原档,f[85],True,0,0,0
+ood,P,analysis_outputs/gp_functional_v7/run/ood/inputs.npz,ae609f495f4291da22f846120e1f09b36f67b0c239b226c5038e285707c9848b,768,本机原档,"x[100,2]",True,0,0,0
+ood,L,analysis_outputs/gp_functional_v7/run/ood/inputs.npz,ae609f495f4291da22f846120e1f09b36f67b0c239b226c5038e285707c9848b,768,本机原档,"x[100,2]",True,0,0,0
+ood,P,analysis_outputs/gp_functional_v7/run/ood/identities.json,1a4d7c55c678a0da90c7fa38ee9c087a920ae67b5c6ff586eb3eb42935389161,1,本机原档,hashes,True,0,0,0
+ood,L,analysis_outputs/gp_functional_v7/run/ood/identities.json,1a4d7c55c678a0da90c7fa38ee9c087a920ae67b5c6ff586eb3eb42935389161,1,本机原档,hashes,True,0,0,0
+ood,P,analysis_outputs/gp_functional_v7/run/ood/detail_multi.csv,3f58bb0a09b563ce0513ba313760371497c2d7fbb0a89478b855c5815143a4c3,1,本机原档,mean_gap,True,0,0,0
+ood,L,analysis_outputs/gp_functional_v7/run/ood/detail_multi.csv,3f58bb0a09b563ce0513ba313760371497c2d7fbb0a89478b855c5815143a4c3,1,本机原档,mean_gap,True,0,0,0
+ood,P,analysis_outputs/gp_functional_v7/run/ood/native.json,7fa99b4da4f977f4438a1e2aa2807a2ab286fc05846cfd18a4ceb901f7cd6a18,1,本机原档,"param,near,tie",True,0,0,0
+ood,L,analysis_outputs/gp_functional_v7/run/ood/native.json,7fa99b4da4f977f4438a1e2aa2807a2ab286fc05846cfd18a4ceb901f7cd6a18,1,本机原档,"param,near,tie",True,0,0,0
+ood,P,analysis_outputs/gp_functional_v7/run/ood/lines/{i}.json.gz,db894ce4ee066cb48428811dd79a808991e12172eda08c3beebde3259691bb00,192,本机原档,"opt,w",True,0,0,0
+ood,L,analysis_outputs/gp_functional_v7/run/ood/lines/{i}.json.gz,db894ce4ee066cb48428811dd79a808991e12172eda08c3beebde3259691bb00,192,本机原档,"opt,w",True,0,0,0

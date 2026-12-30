@@ -1,0 +1,10 @@
+{
+  "max_two_action_distance": 0.0003910064697265625,
+  "median_two_action_distance": 5.459785461425781e-05,
+  "protocol": "6bebfbfc5fcca0509eceb6b0f224863a5c2ec17d2d1b89477f0eb2751a9e91ed",
+  "reproduced": 81,
+  "source": "5ee04708369c1259b141336f21af651a6b57417ddee6193562a74148c4d9c8ee",
+  "total": 747,
+  "unique_cells": 29,
+  "unique_shapes": 81
+}

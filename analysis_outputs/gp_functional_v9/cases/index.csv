@@ -1,0 +1,9 @@
+phase,k,case,family,root,idx,A,B,D,pred_GP,GP,choice,regret,path
+confirm9,P,closest_to_zero,uniform,GPF9-start-view-v1/confirm9/uniform/6/source/16,612,7261635.475554784,7261434.93,-0.0027617514641727816,-0.22360202467815116,0.8964890466065452,B,0.0,cases/confirm9_P_closest_to_zero.json
+replica9,P,closest_to_zero,uniform,GPF9-start-view-v1/replica9/uniform/10/source/0,1248,7866781.9979596725,7866711.84,-0.000891829372359172,-0.12912438259949477,0.6167274249337638,B,0.0,cases/replica9_P_closest_to_zero.json
+confirm9,L,match_A,clustered,GPF9-start-view-v1/confirm9/clustered/1/source/21,461,4882008.952075135,4905887.89,0.4879278625458443,0.7865749363512733,7.258084126677602,A,0.0,cases/confirm9_L_match_A.json
+confirm9,L,match_B,clustered,GPF9-start-view-v1/confirm9/clustered/0/source/29,431,4410337.5457944535,4402341.01,-0.1814779863767042,0.7779562761327781,7.16952762585295,A,0.18147798637670576,cases/confirm9_L_match_B.json
+confirm9,L,largest_miss,clustered,GPF9-start-view-v1/confirm9/clustered/0/source/29,431,4410337.5457944535,4402341.01,-0.1814779863767042,0.7779562761327781,7.16952762585295,A,0.18147798637670576,cases/confirm9_L_largest_miss.json
+replica9,L,match_A,clustered,GPF9-start-view-v1/replica9/clustered/6/source/5,1129,3938767.2598107285,3961447.1,0.5741575900686058,0.6227855485963357,5.5751525939245985,A,0.0,cases/replica9_L_match_A.json
+replica9,L,match_B,clustered,GPF9-start-view-v1/replica9/clustered/0/source/5,937,4159632.047447499,4155309.84,-0.10396242104888259,0.6224173073384961,5.571368924952063,A,0.10396242104887676,cases/replica9_L_match_B.json
+replica9,L,largest_miss,clustered,GPF9-start-view-v1/replica9/clustered/12/source/25,1326,4470415.089268125,4450603.03,-0.44416587889970055,0.7545251453869413,6.928773390668756,A,0.44416587889971026,cases/replica9_L_largest_miss.json

@@ -1,0 +1,34 @@
+{
+  "batch": 128,
+  "cuda": "12.4",
+  "decoder": "f50c7740928142ea515de113c792d004d938a035468f38415d4ff5cc561a6429",
+  "device": "NVIDIA GeForce RTX 4090",
+  "fp32": true,
+  "models": {
+    "L": {
+      "epoch": 150,
+      "path": "/home/haozou/blade-nco-mainline/experiments/BLADE_LEHD_FIXED_K100_BLADE_HARD10K_V1/vendor/LEHD/TSP/result/20230509_153705_train/checkpoint-150.pt",
+      "sha256": "ead8dc462d9b1f6a09fa77025ac8a0c594660f3f1f02fb0d104eeffe48fffa8c"
+    },
+    "P": {
+      "epoch": 3100,
+      "path": "/home/haozou/blade-nco-mainline/pomo_lehd_interpretability/vendor/POMO/NEW_py_ver/TSP/POMO/result/saved_tsp100_model2_longTrain/checkpoint-3100.pt",
+      "sha256": "5c624bc4b9eb30efb45bf50f927513ae46d483d623c3870211ba0cc2e7d400bf"
+    }
+  },
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "params": {
+    "L": "2bc68b477304a30c17eab828f2219d05dfca54ab0596065b938f8dfbc57028d8",
+    "P": "f2a9e32b791f2db17d1bd8355ed0e4643cc9d09aeb15ad0d5f9ea0d7e4c477a1"
+  },
+  "physical_gpu": 0,
+  "platform": "Linux-5.15.0-125-generic-x86_64-with-glibc2.35",
+  "protocol": "6bebfbfc5fcca0509eceb6b0f224863a5c2ec17d2d1b89477f0eb2751a9e91ed",
+  "python": "3.10.12",
+  "scipy": "1.15.3",
+  "seed": 1426,
+  "source": "cd0d22aeb99aab282b23b425ac3ca904f574446e",
+  "tf32": false,
+  "torch": "2.6.0+cu124"
+}

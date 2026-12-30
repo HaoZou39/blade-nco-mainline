@@ -1,0 +1,894 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GP Functional V9</title>
+<style>body{max-width:1130px;margin:auto;padding:40px 4vw 80px;color:#163248;font:16px/1.85 "Noto Sans CJK SC",sans-serif}h1,h2,h3{line-height:1.4}h1{font-size:32px}h2{margin-top:46px;padding-top:16px;border-top:2px solid #bed1dc}ol{background:#eef5f7;padding:18px 22px 18px 48px;border-left:4px solid #00746e}li{margin:.45em 0}a{color:#146296;text-underline-offset:3px}img{display:block;max-width:100%;max-height:810px;margin:18px auto}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}td,th{padding:6px 8px;text-align:right;white-space:nowrap;border-bottom:1px solid #d8e3e9}td:first-child,th:first-child{text-align:left}th{background:#153950;color:white}tr:nth-child(even){background:#f4f8fa}code{overflow-wrap:anywhere}div{overflow:auto} @media print{body{font-size:11px;padding:0}table{font-size:9px}td,th{padding:3px}h2,h3{break-after:avoid}img,tr{break-inside:avoid}div{overflow:visible}}</style><body><h1>换起点还是换视图？冻结 POMO 与 LEHD 的逐图配对验证</h1>
+<p><strong>GP Functional V9 · TSP100 · 确认 / 独立复验 · 每批 512 张图、64 个区块</strong></p>
+<ol>
+<li>V7 两个模型共享 528 张原图，确认 192、复验 144、域外 192，共 1,056 个图与模型配对，整数成本差异 0 项。<a href="audit/v7_recheck.csv">恢复核对</a></li>
+<li>同一生成族内，POMO 两批逐图可选空间 W 均为 0%，LEHD 为 0.000354% / 0.001506%，点估计都低于 0.02% 实用界。<a href="tables/family.csv">分族表</a></li>
+<li>冻结公式经开发集线性校准后，POMO 的块内 R 为 0.306 / 0.394，LEHD 为 0.235 / 0.207，两者排序均复现，但 POMO 在所有留出图选 B、LEHD 全选 A，实际收益 U 均为 0%。<a href="tables/prediction_equal.csv">预测表</a> · <a href="tables/decisions.csv">主判定</a></li>
+<li>两模型的 GP 都没有带来路径节省，计入在线特征和推理后不推荐作为逐图切换应用，单图平均用时为 POMO 8.28 / 7.53 ms，固定 B 为 5.78 / 5.59 ms，LEHD 38.22 / 37.73 ms，固定 A 为 35.68 / 35.75 ms。<a href="tables/time_curves.csv">计时表</a></li>
+</ol>
+<p>这里 A 指同一朝向取 8 个物理起点，B 指同一物理起点遍历 D4 八视图。两者各返回最短合法巡回。D 大于零有利 A。除注明的最优 Gap 以外，数值单位是相对该图两种期望成本均值 S 的百分比。每张图先积分，再对同族图等权，最后对四族等权。</p>
+<h2>1　同一生成族里有多少反向获胜的图</h2>
+<p>每行 128 张母图、16 个完整区块。胜负按 ±0.05% 判定，接近平局图全部保留。原 GP 的 ρ 是不拟合的族内 Spearman，POMO 顺序为 GP_P 与 GP_P100。校准 ρ 与块内 R 来自独立的开发集读出。恒定预测的块按协议给 R 贡献零。</p>
+<h3>POMO</h3>
+<div><table>
+<thead>
+<tr>
+<th>批次</th>
+<th>生成族</th>
+<th>平均 D</th>
+<th>A 胜 %</th>
+<th>B 胜 %</th>
+<th>平 %</th>
+<th>W</th>
+<th>原 GP ρ</th>
+<th>校准 ρ</th>
+<th>块内 R</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>确认</td>
+<td>均匀</td>
+<td>-0.213</td>
+<td>0.0</td>
+<td>89.8</td>
+<td>10.2</td>
+<td>0.000000</td>
+<td>0.085 / 0.107</td>
+<td>-0.085</td>
+<td>-0.182</td>
+</tr>
+<tr>
+<td>确认</td>
+<td>聚类</td>
+<td>-0.952</td>
+<td>0.0</td>
+<td>100.0</td>
+<td>0.0</td>
+<td>0.000000</td>
+<td>-0.366 / -0.428</td>
+<td>0.370</td>
+<td>0.281</td>
+</tr>
+<tr>
+<td>确认</td>
+<td>各向异性</td>
+<td>-1.926</td>
+<td>0.0</td>
+<td>100.0</td>
+<td>0.0</td>
+<td>0.000000</td>
+<td>-0.485 / -0.369</td>
+<td>0.497</td>
+<td>0.466</td>
+</tr>
+<tr>
+<td>确认</td>
+<td>混合</td>
+<td>-1.808</td>
+<td>0.0</td>
+<td>100.0</td>
+<td>0.0</td>
+<td>0.000000</td>
+<td>-0.723 / -0.405</td>
+<td>0.727</td>
+<td>0.658</td>
+</tr>
+<tr>
+<td>复验</td>
+<td>均匀</td>
+<td>-0.180</td>
+<td>0.0</td>
+<td>93.0</td>
+<td>7.0</td>
+<td>0.000000</td>
+<td>-0.107 / 0.030</td>
+<td>0.085</td>
+<td>0.063</td>
+</tr>
+<tr>
+<td>复验</td>
+<td>聚类</td>
+<td>-0.839</td>
+<td>0.0</td>
+<td>100.0</td>
+<td>0.0</td>
+<td>0.000000</td>
+<td>-0.407 / -0.414</td>
+<td>0.418</td>
+<td>0.406</td>
+</tr>
+<tr>
+<td>复验</td>
+<td>各向异性</td>
+<td>-1.908</td>
+<td>0.0</td>
+<td>100.0</td>
+<td>0.0</td>
+<td>0.000000</td>
+<td>-0.385 / -0.316</td>
+<td>0.390</td>
+<td>0.381</td>
+</tr>
+<tr>
+<td>复验</td>
+<td>混合</td>
+<td>-2.183</td>
+<td>0.0</td>
+<td>100.0</td>
+<td>0.0</td>
+<td>0.000000</td>
+<td>-0.792 / -0.478</td>
+<td>0.794</td>
+<td>0.725</td>
+</tr>
+</tbody>
+</table></div>
+<h3>LEHD</h3>
+<div><table>
+<thead>
+<tr>
+<th>批次</th>
+<th>生成族</th>
+<th>平均 D</th>
+<th>A 胜 %</th>
+<th>B 胜 %</th>
+<th>平 %</th>
+<th>W</th>
+<th>原 GP ρ</th>
+<th>校准 ρ</th>
+<th>块内 R</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>确认</td>
+<td>均匀</td>
+<td>0.083</td>
+<td>74.2</td>
+<td>0.0</td>
+<td>25.8</td>
+<td>0.000000</td>
+<td>不可估</td>
+<td>不可估</td>
+<td>0.000</td>
+</tr>
+<tr>
+<td>确认</td>
+<td>聚类</td>
+<td>0.361</td>
+<td>92.2</td>
+<td>0.8</td>
+<td>7.0</td>
+<td>0.001418</td>
+<td>0.499</td>
+<td>0.499</td>
+<td>0.408</td>
+</tr>
+<tr>
+<td>确认</td>
+<td>各向异性</td>
+<td>0.256</td>
+<td>85.9</td>
+<td>0.0</td>
+<td>14.1</td>
+<td>0.000000</td>
+<td>0.647</td>
+<td>0.647</td>
+<td>0.537</td>
+</tr>
+<tr>
+<td>确认</td>
+<td>混合</td>
+<td>0.107</td>
+<td>77.3</td>
+<td>0.0</td>
+<td>22.7</td>
+<td>0.000000</td>
+<td>0.023</td>
+<td>0.023</td>
+<td>-0.007</td>
+</tr>
+<tr>
+<td>复验</td>
+<td>均匀</td>
+<td>0.094</td>
+<td>80.5</td>
+<td>0.0</td>
+<td>19.5</td>
+<td>0.000000</td>
+<td>不可估</td>
+<td>不可估</td>
+<td>0.000</td>
+</tr>
+<tr>
+<td>复验</td>
+<td>聚类</td>
+<td>0.317</td>
+<td>88.3</td>
+<td>3.1</td>
+<td>8.6</td>
+<td>0.005812</td>
+<td>0.388</td>
+<td>0.388</td>
+<td>0.412</td>
+</tr>
+<tr>
+<td>复验</td>
+<td>各向异性</td>
+<td>0.248</td>
+<td>86.7</td>
+<td>0.0</td>
+<td>13.3</td>
+<td>0.000000</td>
+<td>0.489</td>
+<td>0.489</td>
+<td>0.464</td>
+</tr>
+<tr>
+<td>复验</td>
+<td>混合</td>
+<td>0.112</td>
+<td>83.6</td>
+<td>0.0</td>
+<td>16.4</td>
+<td>0.000211</td>
+<td>-0.071</td>
+<td>-0.071</td>
+<td>-0.047</td>
+</tr>
+</tbody>
+</table></div>
+<p>POMO 在 1,024 张留出图上全部满足 D&lt;0，最接近平局的一张为 −0.000892%。LEHD 确认有 1 张 D&lt;0，复验有 6 张，超过 0.05% 的 B 优势分别有 1 和 4 张，均为聚类图。其余两张混合图位于平局带。分差完整分位数、平均赢幅、原始与标准化长度、P、N 和区间见<a href="tables/family.csv">族内数值</a>，0 与 0.10 阈值另见<a href="tables/sensitivity.csv">敏感性表</a>。</p>
+<p><img alt="同尺度分布" src="figures/distribution.png" /></p>
+<p><a href="figures/cdf.png">分模型累积分布</a> 保留两批的全部极端图。</p>
+<h2>2　历史单次配对为何看起来更有空间</h2>
+<p>本机完整 CSV、各 108 行巡回、身份、原始坐标、F85 和最优值档案都保留了。表 23 和三阶段汇总中，各项未舍入平均 Gap 的最大差为 1.78×10⁻¹⁵ 个百分点。原方向的起点 0 与八方向中的第一条在 1,056 对上连访问次序也一致，故只有 107 种不同组合。旧档从巡回重新计价，未重启旧任务。精简表仅用于交叉核对，域外使用本机完整表。</p>
+<div><table>
+<thead>
+<tr>
+<th>V7 阶段</th>
+<th>每模型图数</th>
+<th>POMO 单次 W → 固定 0 后积分</th>
+<th>LEHD 单次 W → 固定 0 后积分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>确认</td>
+<td>192</td>
+<td>0.1427 → 0.1206</td>
+<td>0.0935 → 0.0703</td>
+</tr>
+<tr>
+<td>复验</td>
+<td>144</td>
+<td>0.1666 → 0.1544</td>
+<td>0.0934 → 0.0669</td>
+</tr>
+<tr>
+<td>域外</td>
+<td>192</td>
+<td>0.1795 → 0.1625</td>
+<td>0.0822 → 0.0443</td>
+</tr>
+</tbody>
+</table></div>
+<p>这里积分只覆盖从其余 99 个起点抽 7 个的随机性。B 的物理起点与 A 的朝向仍固定。<a href="audit/v7_by_family.csv">旧档分族与原 GP</a> · <a href="audit/v7_pairs.csv">旧档逐图值</a> · <a href="audit/v7_opt_strata.csv">按真实单向百起点平均 Gap 分层</a></p>
+<p>在同一批 V9 图上可以隔离口径变化。前两列模仿历史，第三列允许事后挑中某次部署里更短的一个解，第四列是它超出可部署逐图期望空间的部分。每图 256 对独立部署，每次 A、B 共用锚点，按赢、平、负三类计算重复一致率。重抽并未增加样本量。</p>
+<div><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>批次</th>
+<th>历史单次</th>
+<th>固定 0 积分</th>
+<th>随机单次事后</th>
+<th>多算的空间</th>
+<th>重复一致</th>
+<th>期望 W</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>POMO</td>
+<td>确认</td>
+<td>0.1586</td>
+<td>0.1458</td>
+<td>0.1650</td>
+<td>0.1650</td>
+<td>52.1%</td>
+<td>0.000000</td>
+</tr>
+<tr>
+<td>POMO</td>
+<td>复验</td>
+<td>0.2052</td>
+<td>0.1807</td>
+<td>0.1845</td>
+<td>0.1845</td>
+<td>51.7%</td>
+<td>0.000000</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>确认</td>
+<td>0.1077</td>
+<td>0.0828</td>
+<td>0.1058</td>
+<td>0.1054</td>
+<td>44.5%</td>
+<td>0.000354</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>复验</td>
+<td>0.0931</td>
+<td>0.0836</td>
+<td>0.1101</td>
+<td>0.1086</td>
+<td>43.8%</td>
+<td>0.001506</td>
+</tr>
+</tbody>
+</table></div>
+<p>随机抽取的胜负很不稳定。以 POMO 复验为例，单次事后空间 0.1845%，但在看到路径之前，逐图无一例期望成本优于固定 B。LEHD 的少量反例也无法支撑实用量级的收益。<a href="tables/randomness.csv">口径对照及配对区间</a> · <a href="tables/stability.csv">固定朝向、固定起点及共享锚点重复</a></p>
+<h2>3　排序、校准与切换</h2>
+<p>使用 V7 冻结的完整 AST、原标准化、带符号的保护除法、裁剪和目标反变换。历史三个阶段共 4,368 张图的旧列逐项吻合。GP_P 与 GP_P100 都以相对最优的 Gap 为目标，原训练根数 2,600 和 960，验证根数 1,000 和 384。二者的差值是不同训练子集下的描述性量，不能直接解释为八起点对八视图的优势。差值与单轨迹到同方向百起点改善的四族平均 ρ 为 0.367 / 0.356，与 D 则为 −0.293 / −0.351。LEHD 的 GP_L100 恒为 −0.0000119867，只作负对照。<a href="tables/zero_fit.csv">逐族原公式与 A、B 改善</a> · <a href="tables/gp_output.csv">原值漂移</a></p>
+<p>只在 dev9 的 384 张图上分别拟合一次 Ridge，斜率惩罚为 1，截距不惩罚。每个输入列用开发均值与总体标准差变换，精确常数移除。预测正选 A，负选 B，零用开发集最佳固定。原量纲读出可手算如下。</p>
+<ul>
+<li>POMO 的预测 D = 0.074515825115202272 -0.32202420294753475 × GP_P -0.030149709572089563 × GP_P100</li>
+<li>LEHD 的预测 D = 0.080190195055425337 +0.09732385695275711 × GP_L</li>
+</ul>
+<div><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>批次</th>
+<th>MAE</th>
+<th>相对族均值的 MSE 改善</th>
+<th>恒定块 /64</th>
+<th>AA/AB/BA/BB</th>
+<th>平衡准确率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>POMO</td>
+<td>确认</td>
+<td>0.7875</td>
+<td>21.5%</td>
+<td>0</td>
+<td>0/0/0/499</td>
+<td>不可估</td>
+</tr>
+<tr>
+<td>POMO</td>
+<td>复验</td>
+<td>0.8241</td>
+<td>19.0%</td>
+<td>0</td>
+<td>0/0/0/503</td>
+<td>不可估</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>确认</td>
+<td>0.1217</td>
+<td>28.5%</td>
+<td>27</td>
+<td>422/0/1/0</td>
+<td>0.500</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>复验</td>
+<td>0.1170</td>
+<td>18.7%</td>
+<td>24</td>
+<td>434/0/4/0</td>
+<td>0.500</td>
+</tr>
+</tbody>
+</table></div>
+<p>混淆矩阵首字母是真实方向，次字母为选择。POMO 的平局带外缺少 A 类，平衡准确率无定义。LEHD 的 GP_L 存在大量相同输出，均匀族两批均恒定。正的 R 可以来自对同一优势方向的幅度排序。POMO 两批预测上界仍分别只有 −0.123、−0.122，LEHD 两批预测下界均约 0.123，均未跨过零。</p>
+<p><img alt="留出校准" src="figures/calibration.png" /></p>
+<p>按开发集单起点 GP 四分位切分后，LEHD 聚类最高分组的两批有效根为 33 / 30 张，A、B 明显获胜数为 32 比 1 与 26 比 3，组内秩相关为 0.232 / 0.010。单一 GP_L 在完全同值时无法再区分实例。POMO 双公式相对 GP_P 单公式均未取得任何路径节省。V9 无可靠最优值，未做真实 Gap 匹配。旧档有 opt 的辅助分析单列，未把历史方向扩展成完整矩阵。<a href="tables/difficulty.csv">分层表</a> · <a href="tables/prediction.csv">单公式与辅助对照</a></p>
+<h2>4　两模型分别判定</h2>
+<p>每批两个模型共享 20,000 次按族分层、完整生成块有放回重抽。每模型四族各有 P、N、相对 A 和相对 B 的收益，加上整体 R。共 34 项标准化偏差的绝对最大值取 95% 分位数，确认和复验分别为 2.897 与 3.008。按共同带的端点先取族内最小再等权平均。表中 W 列为普通配对区间，R 和 U 列为主检验同时带。</p>
+<div><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>批次</th>
+<th>W [普通 95%]</th>
+<th>R [同时 95%]</th>
+<th>U [同时 95%]</th>
+<th>选 A</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>POMO</td>
+<td>确认</td>
+<td>0.000000 [0.000000, 0.000000]</td>
+<td>0.306 [0.214, 0.398]</td>
+<td>0.0000 [0.0000, 0.0000]</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>POMO</td>
+<td>复验</td>
+<td>0.000000 [0.000000, 0.000000]</td>
+<td>0.394 [0.285, 0.502]</td>
+<td>0.0000 [0.0000, 0.0000]</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>确认</td>
+<td>0.000354 [0.000000, 0.001063]</td>
+<td>0.235 [0.141, 0.328]</td>
+<td>0.0000 [0.0000, 0.0000]</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>复验</td>
+<td>0.001506 [0.000225, 0.003438]</td>
+<td>0.207 [0.113, 0.301]</td>
+<td>0.0000 [0.0000, 0.0000]</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table></div>
+<p>部分生成族未观察到反方向胜利。它们的 P 或 N 在所有重抽中为零，无法用样本证明其总体结构必为零，所以 W 的联合界记缺失。普通区间为零时也不能用它证明总体上界。对已锁定规则与同一个固定策略逐图相同产生的零收益项，按恒等零处理。无一模型达到两批 W 联合下界超过 0.02% 的条件，也不能用缺失的联合上界作等效性断言。两模型的 R 都通过双批检验，U 均未通过。未计算 U/W。<a href="tables/joint34.csv">34 项联合带</a> · <a href="tables/support.csv">支持计数</a> · <a href="scientific_verdict.json">机器判定</a></p>
+<div><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>批次</th>
+<th>全局到族固定</th>
+<th>块内 W</th>
+<th>去最大 1% 后 W</th>
+<th>平均遗憾</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>POMO</td>
+<td>确认</td>
+<td>0.00000</td>
+<td>0.000000</td>
+<td>0.000000</td>
+<td>0.000000</td>
+</tr>
+<tr>
+<td>POMO</td>
+<td>复验</td>
+<td>0.00000</td>
+<td>0.000000</td>
+<td>0.000000</td>
+<td>0.000000</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>确认</td>
+<td>0.00000</td>
+<td>0.000354</td>
+<td>0.000000</td>
+<td>0.000354</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>复验</td>
+<td>0.00000</td>
+<td>0.001506</td>
+<td>0.000381</td>
+<td>0.001506</td>
+</tr>
+</tbody>
+</table></div>
+<p>每族去除相对族内最佳固定损失最大的 2 张图，按向上取整执行。全局最佳固定与各族最佳固定相同，全局到逐图理想的空间全部来自族内。逐图成本用同一 S 验算，W−U 等于平均遗憾，U≤W。POMO 不存在明显 A 胜的反例，LEHD 的非零空间对少量极端图很敏感。</p>
+<p><img alt="可选空间与收益" src="figures/utility.png" /></p>
+<h2>5　相同八条候选下的部署价值</h2>
+<p>各列为对照减 GP 的平均百分比，正数表示 GP 较省。最佳静态在 dev9 的 A、B、两种混合中锁定。2×4 与 4×2 在各视图共享同一组物理起点。几何规则使用最近邻均值与变异系数、最长 MST 边占比、凸包面积和协方差特征值比。所有线性对照同预算。</p>
+<div><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>批次</th>
+<th>A</th>
+<th>B</th>
+<th>最佳静态</th>
+<th>2×4</th>
+<th>4×2</th>
+<th>几何</th>
+<th>原始列</th>
+<th>原始+GP</th>
+<th>置换</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>POMO</td>
+<td>确认</td>
+<td>1.22457</td>
+<td>0.00000</td>
+<td>0.00000</td>
+<td>0.55834</td>
+<td>0.18956</td>
+<td>0.03790</td>
+<td>0.03275</td>
+<td>0.02201</td>
+<td>0.00000</td>
+</tr>
+<tr>
+<td>POMO</td>
+<td>复验</td>
+<td>1.27749</td>
+<td>0.00000</td>
+<td>0.00000</td>
+<td>0.56192</td>
+<td>0.19789</td>
+<td>0.02320</td>
+<td>0.02274</td>
+<td>0.01147</td>
+<td>0.00000</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>确认</td>
+<td>0.00000</td>
+<td>0.20184</td>
+<td>0.00000</td>
+<td>0.01084</td>
+<td>0.06672</td>
+<td>0.00067</td>
+<td>0.00137</td>
+<td>0.00000</td>
+<td>0.00000</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>复验</td>
+<td>0.00000</td>
+<td>0.19281</td>
+<td>0.00000</td>
+<td>0.00879</td>
+<td>0.06252</td>
+<td>0.00015</td>
+<td>0.00071</td>
+<td>0.00000</td>
+<td>0.00000</td>
+</tr>
+</tbody>
+</table></div>
+<p>POMO 一直使用八视图，LEHD 一直使用八起点。只选各自固定策略即可达到相同质量。用 GP 做逐图选择的附加收益为零。POMO 相对几何和活跃列读出节省约 0.02% 至 0.04%，这些对照偶尔切换到更差的策略，固定 B 同样能做到。LEHD 对几何读出的微小优势在复验普通区间触及零。不能把这些差值归因于 GP 独有的信息。</p>
+<p>同族同块联合打乱 GP 向量 2,000 次，各块选择比例完全不变，成本差的分布与解析期望均退化到零。实际选择过程无法从排序中获得回报。<a href="tables/comparisons.csv">全部基线及配对区间</a> · <a href="tables/permutation.csv">置换</a> · <a href="tables/errors.csv">尾部误选</a></p>
+<h2>6　相同时间下的实际成本</h2>
+<p>在同一张 RTX 4090 上轮换配置，先用 smoke 对每个配置预热 5 轮，再同步计时 10 轮。开发集每块第一根共 48 张，两个留出批次各 64 张。每批量独立校准。在计时入口只读原图、锁定计划和相应的输入特征，先定策略，再执行其全部候选。预存口径只免去特征提取，两种口径都计算 GP 和读出。计时包含 CPU 分桶、传输、等待、解码、闭环择优和还原次序。相同视图共享编码。峰值为该计时进程已分配 GPU 内存，包含已预热的图缓存，逐方法估算另列。</p>
+<p>固定列用 POMO 的 B 与 LEHD 的 A。均时和选择耗时是每图毫秒，中位数和 P90 是每请求毫秒。图/秒按总吞吐计算。</p>
+<div><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>批次</th>
+<th>批量</th>
+<th>固定</th>
+<th>预存 GP</th>
+<th>在线 GP</th>
+<th>请求中位</th>
+<th>请求 P90</th>
+<th>图/秒</th>
+<th>提取与选择</th>
+<th>峰值 MB</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>POMO</td>
+<td>确认</td>
+<td>1</td>
+<td>5.782</td>
+<td>6.059</td>
+<td>8.281</td>
+<td>8.257</td>
+<td>8.377</td>
+<td>120.8</td>
+<td>2.462</td>
+<td>283.6</td>
+</tr>
+<tr>
+<td>POMO</td>
+<td>复验</td>
+<td>1</td>
+<td>5.587</td>
+<td>5.816</td>
+<td>7.531</td>
+<td>7.402</td>
+<td>8.044</td>
+<td>132.8</td>
+<td>1.876</td>
+<td>283.6</td>
+</tr>
+<tr>
+<td>POMO</td>
+<td>确认</td>
+<td>8</td>
+<td>1.211</td>
+<td>1.259</td>
+<td>3.374</td>
+<td>26.928</td>
+<td>27.445</td>
+<td>296.4</td>
+<td>2.152</td>
+<td>284.1</td>
+</tr>
+<tr>
+<td>POMO</td>
+<td>复验</td>
+<td>8</td>
+<td>1.125</td>
+<td>1.163</td>
+<td>2.682</td>
+<td>20.894</td>
+<td>22.967</td>
+<td>372.8</td>
+<td>1.542</td>
+<td>284.1</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>确认</td>
+<td>1</td>
+<td>35.679</td>
+<td>35.997</td>
+<td>38.222</td>
+<td>38.419</td>
+<td>38.659</td>
+<td>26.2</td>
+<td>2.354</td>
+<td>283.6</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>复验</td>
+<td>1</td>
+<td>35.750</td>
+<td>35.916</td>
+<td>37.732</td>
+<td>37.716</td>
+<td>37.921</td>
+<td>26.5</td>
+<td>1.932</td>
+<td>283.6</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>确认</td>
+<td>8</td>
+<td>11.677</td>
+<td>11.706</td>
+<td>13.481</td>
+<td>106.653</td>
+<td>113.163</td>
+<td>74.2</td>
+<td>1.835</td>
+<td>284.1</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>复验</td>
+<td>8</td>
+<td>11.705</td>
+<td>11.705</td>
+<td>13.391</td>
+<td>106.623</td>
+<td>108.560</td>
+<td>74.7</td>
+<td>1.736</td>
+<td>284.1</td>
+</tr>
+</tbody>
+</table></div>
+<p>先按开发集平均总时间选出不超预算的最低成本固定配置，再从静态时间与成本下凸包的相邻配置独立于图特征混用。<a href="time_lock.json">预算锁</a> 给出固定概率。每个请求按该概率选一个配置，按轮次做随机化取整。质量按整批 512 张图和锁定概率算期望。时间以实测为准，差值为对照除以 GP 再减 1。只有差幅在 5% 以内可以近似等时比较。表中正收益代表 GP 更好。</p>
+<div><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>批次</th>
+<th>批量</th>
+<th>静态对照</th>
+<th>ms/图</th>
+<th>与在线差</th>
+<th>等时</th>
+<th>对照减 GP [95%]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>POMO</td>
+<td>确认</td>
+<td>1</td>
+<td>v8s4</td>
+<td>6.647</td>
+<td>-19.73%</td>
+<td>否</td>
+<td>-0.51485 [-0.56202, -0.47197]</td>
+</tr>
+<tr>
+<td>POMO</td>
+<td>确认</td>
+<td>1</td>
+<td>v8s4 与 v8s100，后者 3.68%</td>
+<td>7.600</td>
+<td>-8.22%</td>
+<td>否</td>
+<td>-0.53409 [-0.58267, -0.48995]</td>
+</tr>
+<tr>
+<td>POMO</td>
+<td>复验</td>
+<td>1</td>
+<td>v8s4</td>
+<td>6.457</td>
+<td>-14.27%</td>
+<td>否</td>
+<td>-0.55686 [-0.61244, -0.50787]</td>
+</tr>
+<tr>
+<td>POMO</td>
+<td>复验</td>
+<td>1</td>
+<td>v8s4 与 v8s100，后者 3.68%</td>
+<td>7.367</td>
+<td>-2.17%</td>
+<td>是</td>
+<td>-0.57864 [-0.63591, -0.52817]</td>
+</tr>
+<tr>
+<td>POMO</td>
+<td>确认</td>
+<td>8</td>
+<td>v8s4</td>
+<td>1.667</td>
+<td>-50.59%</td>
+<td>否</td>
+<td>-0.51485 [-0.56202, -0.47197]</td>
+</tr>
+<tr>
+<td>POMO</td>
+<td>确认</td>
+<td>8</td>
+<td>v8s4 与 v8s100，后者 3.41%</td>
+<td>2.418</td>
+<td>-28.33%</td>
+<td>否</td>
+<td>-0.53268 [-0.58115, -0.48864]</td>
+</tr>
+<tr>
+<td>POMO</td>
+<td>复验</td>
+<td>8</td>
+<td>v8s4</td>
+<td>1.580</td>
+<td>-41.10%</td>
+<td>否</td>
+<td>-0.55686 [-0.61244, -0.50787]</td>
+</tr>
+<tr>
+<td>POMO</td>
+<td>复验</td>
+<td>8</td>
+<td>v8s4 与 v8s100，后者 3.41%</td>
+<td>2.331</td>
+<td>-13.10%</td>
+<td>否</td>
+<td>-0.57705 [-0.63419, -0.52668]</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>确认</td>
+<td>1</td>
+<td>A</td>
+<td>35.679</td>
+<td>-6.65%</td>
+<td>否</td>
+<td>0.00000 [0.00000, 0.00000]</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>确认</td>
+<td>1</td>
+<td>A 与 v1s16，后者 31.24%</td>
+<td>38.023</td>
+<td>-0.52%</td>
+<td>是</td>
+<td>-0.04002 [-0.04470, -0.03547]</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>复验</td>
+<td>1</td>
+<td>A</td>
+<td>35.750</td>
+<td>-5.25%</td>
+<td>否</td>
+<td>0.00000 [0.00000, 0.00000]</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>复验</td>
+<td>1</td>
+<td>A 与 v1s16，后者 31.24%</td>
+<td>37.761</td>
+<td>0.08%</td>
+<td>是</td>
+<td>-0.04035 [-0.04571, -0.03547]</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>确认</td>
+<td>8</td>
+<td>A</td>
+<td>11.677</td>
+<td>-13.38%</td>
+<td>否</td>
+<td>0.00000 [0.00000, 0.00000]</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>确认</td>
+<td>8</td>
+<td>A 与 v1s16，后者 16.77%</td>
+<td>13.438</td>
+<td>-0.32%</td>
+<td>是</td>
+<td>-0.02148 [-0.02400, -0.01904]</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>复验</td>
+<td>8</td>
+<td>A</td>
+<td>11.705</td>
+<td>-12.59%</td>
+<td>否</td>
+<td>0.00000 [0.00000, 0.00000]</td>
+</tr>
+<tr>
+<td>LEHD</td>
+<td>复验</td>
+<td>8</td>
+<td>A 与 v1s16，后者 16.77%</td>
+<td>13.317</td>
+<td>-0.55%</td>
+<td>是</td>
+<td>-0.02166 [-0.02454, -0.01904]</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="tables/time_curves.csv">全部 11 个静态网格点及在线配置</a> · <a href="tables/time_requests.csv.gz">逐请求计时</a> · <a href="tables/time_controls.csv">锁定预算对照</a></p>
+<p><img alt="实际耗时与质量" src="figures/time.png" /></p>
+<p>逐请求核验了 54,360 次调用、7,440,320 条在线巡回。物理起点、方向、合法性、分支、闭环计价及返回最短值均通过。与离线批量 128 的记录相比，747 条访问序列不同，747 条成本不同，最大整数绝对差 914,644。这里按实际执行次数计，包含同样计划的多轮重放。详见<a href="audit/timing_differences.csv">分歧定位</a>。质量仍取锁定的完整离线期望，不用在线样本改写矩阵。</p>
+<p>其中有 0 个逐图返回最短值与同一计划在离线矩阵中的值不同，在线 GP 对应 0 个。计时数据的配对质量比较统一使用 800 格期望。对照时间超出容差的行只用于描述。</p>
+<p><strong>按模型解读。</strong> POMO 确认批的 8×4 固定配置单图为 6.65 ms，低于 GP 的 8.28 ms，期望路径还短 0.515%。复验为 6.46 对 7.53 ms，短 0.557%。POMO 预算混用对照只有复验单图进入等时容差，未在两批共同实现等时。LEHD 单图的固定 A 在两批都与 GP 等质量且更快。把部分请求从 8 个起点增加到 16 个，实测用时与 GP 的差异均小于 0.6%。单图请求的期望成本在两批分别少 0.0400% 和 0.0404%，八图批量下分别少 0.0215% 和 0.0217%。</p>
+<p><strong>浮点复核。</strong> 合并重复轮次后有 29 个不同的母图、模型、视图、起点组合出现轨迹分歧。在每条分歧的首个不同动作之前固定相同合法前缀，分别按原来两种 FP32 批量形状重放。81 个按配置和批量分列的记录中，81 个复现了两边的动作。两动作到当步最高分的最大距离为 0.000391，中位数为 5.46e-05。这项事后数值核验不参与任何选择或模型拟合。<a href="audit/precision.csv">首分歧分数</a></p>
+<h2>7　反例与数值边界</h2>
+<p>POMO 两批均无同族异向匹配，也无正误选损失。保留了最接近平局的两张图。LEHD 复验聚类图 #1129 与 #937 的 GP_L 分别是 5.57515 和 5.57137，D 分别为 +0.57416% 和 −0.10396%，读出却都预测约 +0.62%。图 #937 的实际一次八路径预算中 A 碰巧更短，期望却是 B 更好。复验最大误选为 #1326，损失 0.44417%，确认最大误选为 #431，损失 0.18148%。</p>
+<p><img alt="LEHD 同族匹配 A" src="cases/replica9_L_match_A.png" /></p>
+<p><img alt="LEHD 同族匹配 B" src="cases/replica9_L_match_B.png" /></p>
+<p><a href="cases/index.csv">案例索引和完整路径</a> · <a href="cases/support.json">反向支持情况</a> · <a href="cases/replica9_L_largest_miss.png">最大误选</a></p>
+<h2>8　可复算范围</h2>
+<ul>
+<li>同步时本地与远端各有 4 个独有提交，快进失败。本地 main 保留 04088a6a，origin/main 已取回 cd0d22a。协议按该提交只读提取，SHA-256 为 <code>6bebfbfc5fcca0509eceb6b0f224863a5c2ec17d2d1b89477f0eb2751a9e91ed</code>，V7 关键源文件与该提交核对一致。未提交或推送。</li>
+<li>32 张 smoke 只用于验收。dev9 共 384 张，confirm9 与 replica9 各 512 张。每块同族 8 张。两模型共享输入、朝向与起点计划。身份排查见<a href="audit/final_identity.json">身份表</a>，未触及封存正式集。全部 2,304,000 条离线巡回含 smoke 均存档，按原图逐边就近取整、闭合验价。推理用 FP32、关闭 TF32，物理编号顺序合法候选按 softmax 首个最大值选择。近并列见<a href="audit/near_ties.csv">逐步记录</a>。</li>
+<li>V7 原提取器以 salesperson 1.0.0 生成 85 列，128 张旧图按列完全一致。POMO 活跃并集为 11、23、36、37、38、39、50，LEHD 为 53、55、77。只算活跃列与完整提取在全部新图上最大绝对误差约 2×10⁻¹⁵。D4 重算时 GP_P、GP_P100、GP_L 最大绝对漂移分别为 4.23×10⁻⁶、6.27×10⁻⁶、2.56×10⁻⁶。物理重排最大漂移小于 2.1×10⁻¹³，无策略切换，主读出始终使用原图。<a href="audit/feature_validation.csv">特征核对</a> · <a href="tables/symmetry.csv">变换统计</a></li>
+<li>独立 CPU 实现通过排序间距与生存概率重建 11 个配置，核对 2,816 个开发及正式矩阵、线性正规方程、所有主重抽与置换。D 最大绝对差 4.4e-14。<a href="audit/recompute.json">复算结果</a> · <a href="README.md">复现命令</a> · <a href="logs/events.jsonl">运行日志</a></li>
+<li>这两套冻结模型在 TSP100 和当前四种生成族中支持相对优势排序。跨尺度、真实分布、其他网络及网络内部是否实现相同公式均未检验。作为论文证据，适合报告起点与朝向随机性如何影响事后互补性，以及排序与实际选择收益的分离。</li>
+</ul>
+<h2>9　执行与审计索引</h2>
+<p>从落盘协议副本到汇总约 143.1 分钟，包括实现、计算、核验和等待。两批正式离线推理约 19.5 分钟，开发与留出在线测速约 106.5 分钟。V9 使用 GPU 0，V8 使用 GPU 1，主程序降低 CPU 调度优先级，BLAS 限单线程。开发与两批留出均无缺块，原模型和特征依赖可用。初次历史盘点时发现 Git 中域外精简表缺失，已用本机完整原档复核。补充分歧复核首轮误把矩阵哈希读作文件路径，已改用清单中的 npz 路径重新核验全部分歧，未改动任何矩阵或计时结果。补充报告的 CPU 刷新曾中断（退出码 143），从原记录重新验收。新图没有最优标签，联合界无方差的限制与超出等时容差的配置分别登记。</p>
+<p><a href="tables/execution.csv">分模型吞吐和近并列</a> · <a href="audit/table23.csv">核对 Git 表 23</a> · <a href="audit/updated_identity.json">补查 V8 身份</a> · <a href="audit/ledger.json">执行台账</a> · <a href="SHA256SUMS">全部校验和</a></p></body></html>

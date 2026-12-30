@@ -1,0 +1,30 @@
+{
+  "confirm9_L": {
+    "A_clear": 422,
+    "B_clear": 1,
+    "has_error": true,
+    "has_pair": true,
+    "n": 512
+  },
+  "confirm9_P": {
+    "A_clear": 0,
+    "B_clear": 499,
+    "has_error": false,
+    "has_pair": false,
+    "n": 512
+  },
+  "replica9_L": {
+    "A_clear": 434,
+    "B_clear": 4,
+    "has_error": true,
+    "has_pair": true,
+    "n": 512
+  },
+  "replica9_P": {
+    "A_clear": 0,
+    "B_clear": 503,
+    "has_error": false,
+    "has_pair": false,
+    "n": 512
+  }
+}

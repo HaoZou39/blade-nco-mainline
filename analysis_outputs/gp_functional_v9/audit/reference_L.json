@@ -1,0 +1,9 @@
+{
+  "eager": true,
+  "n_reference": 128,
+  "shared_errors": [
+    0,
+    0
+  ],
+  "vendor_errors": 0
+}

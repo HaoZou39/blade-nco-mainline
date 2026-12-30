@@ -1,0 +1,107 @@
+{
+  "epsilon": 0.02,
+  "fit": "02d2b266de26376e037121b4718ebefe31e2c6ee0bcf340c8ffeb2bdc349af88",
+  "models": {
+    "LEHD": {
+      "R_supported": true,
+      "U_supported": false,
+      "W_limited": false,
+      "W_supported": false,
+      "competitive": false,
+      "estimates": [
+        {
+          "R": 0.234642809733053,
+          "R_sim_hi": 0.327992667977973,
+          "R_sim_lo": 0.141292951488133,
+          "U": 0.0,
+          "U_sim_hi": 0.0,
+          "U_sim_lo": 0.0,
+          "W": 0.000354449192142,
+          "W_sim_hi": null,
+          "W_sim_lo": null,
+          "blocks": 64,
+          "n": 512,
+          "phase": "confirm9"
+        },
+        {
+          "R": 0.20725737023494,
+          "R_sim_hi": 0.301101157866047,
+          "R_sim_lo": 0.113413582603832,
+          "U": 0.0,
+          "U_sim_hi": 0.0,
+          "U_sim_lo": 0.0,
+          "W": 0.001505819145946,
+          "W_sim_hi": null,
+          "W_sim_lo": null,
+          "blocks": 64,
+          "n": 512,
+          "phase": "replica9"
+        }
+      ],
+      "families_supported": [],
+      "paired_controls": {
+        "active": false,
+        "dev_static": false,
+        "geometry": false,
+        "shuffled": false
+      },
+      "practical": false,
+      "time_matched": {
+        "1": false,
+        "8": false
+      }
+    },
+    "POMO": {
+      "R_supported": true,
+      "U_supported": false,
+      "W_limited": false,
+      "W_supported": false,
+      "competitive": false,
+      "estimates": [
+        {
+          "R": 0.305803571428571,
+          "R_sim_hi": 0.397714843686107,
+          "R_sim_lo": 0.213892299171036,
+          "U": 0.0,
+          "U_sim_hi": 0.0,
+          "U_sim_lo": 0.0,
+          "W": 0.0,
+          "W_sim_hi": null,
+          "W_sim_lo": null,
+          "blocks": 64,
+          "n": 512,
+          "phase": "confirm9"
+        },
+        {
+          "R": 0.39360119047619,
+          "R_sim_hi": 0.502360981137278,
+          "R_sim_lo": 0.284841399815103,
+          "U": 0.0,
+          "U_sim_hi": 0.0,
+          "U_sim_lo": 0.0,
+          "W": 0.0,
+          "W_sim_hi": null,
+          "W_sim_lo": null,
+          "blocks": 64,
+          "n": 512,
+          "phase": "replica9"
+        }
+      ],
+      "families_supported": [],
+      "paired_controls": {
+        "active": true,
+        "dev_static": false,
+        "geometry": true,
+        "shuffled": false
+      },
+      "practical": false,
+      "time_matched": {
+        "1": false,
+        "8": false
+      }
+    }
+  },
+  "protocol": "6bebfbfc5fcca0509eceb6b0f224863a5c2ec17d2d1b89477f0eb2751a9e91ed",
+  "secondary": "Static, simple geometry, active-feature and randomization comparisons use ordinary paired intervals.",
+  "timing": true
+}

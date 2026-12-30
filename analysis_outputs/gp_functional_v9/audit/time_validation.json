@@ -1,0 +1,14 @@
+{
+  "best_differences": 0,
+  "checked": 7440320,
+  "clocked_requests": 54360,
+  "cost_differences": 747,
+  "gp_best_differences": 0,
+  "legality": true,
+  "locked_selection": true,
+  "max_abs_delta": 914644,
+  "path_differences": 747,
+  "plan": true,
+  "pricing": true,
+  "source": "Independent schedule, closure and physical ID verification after clocks stopped."
+}

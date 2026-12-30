@@ -1,0 +1,60 @@
+{
+  "archives": [
+    "research_materials.zip",
+    "primary_data.zip",
+    "research_data.zip"
+  ],
+  "code": {
+    "__init__.py": "1f6fd806780ef3b71c9630125c09113cc96eaa0edf93f2b0a660937d18c2abb8",
+    "audit.py": "12f9f84c2adb35a32d8a536c2a00eb85ab9e66b7260bffcd27f22e6b3c54bb4e",
+    "base.py": "fbff028d8a9267dd988e433f980edda314159bc2981b9bf6317d67a81e61e3df",
+    "inference.py": "f50c7740928142ea515de113c792d004d938a035468f38415d4ff5cc561a6429",
+    "monitor.py": "7a744b8bf71067d9bcc5c0088c4e96e2fd876276d3ffb304f4724346b44ddb00",
+    "panels.py": "c326f459faee17024521d7d1bf61ebbb4a0f6e6e6b08a8de3db64c44bbcfa051",
+    "quality.py": "28a912e14a8b8767325b52b749a57ab814abe5c587d7571431b262f9c1035e96",
+    "recompute.py": "40a5837eb8122d6b5494221609911f8a3edb444fd3e34ddc565e3be5745ccdc5",
+    "run.py": "fa09cbeabf97cfc61669accc217c7ebca099bc040163a95671eb36424ae90b09",
+    "scoring.py": "6d065e7e4fd48fc2e038f4df8f051a2d48bec4c8188c61183f730e69155f3cf8",
+    "statistics.py": "d57c210dfc25da923f0248a5ee8706a4d1bb11cd16e616813a7d3269e2515504",
+    "tests/test_v9.py": "34f404170cf47103ca4b79a8eb71c9e2fce2e8623d09549bbaa7fd64f6f9d601",
+    "timing.py": "0123b43b2c3e61860b4183df33a9b80e4cb93570d16635cc888b10051871c087"
+  },
+  "files": {
+    "base": "dfe9e4c1c676eb4660aa82582e0665b3910fc58ac8433eedcbf471c6fa77cd54",
+    "extra": "2201f493cfc4fbaf8d105044d1b207e349481c0c365dcd465041de6a07051926",
+    "net": "d56670adc597a706153eb3fb877813c163485191fd42390616aec08dbf6f9400",
+    "panels": "d89f8d9a112512db31342aaff6044b690d05d9e6903c52568d09dc184ad106ba"
+  },
+  "gp": "1ff324514cdac1294c22ed4abc8c7e280b4ee7e8c0205e92ab9ab0965f254265",
+  "models": {
+    "L": {
+      "epoch": 150,
+      "fixed_diff": 0,
+      "fp64_tour_diff": 0,
+      "near_ties": 0,
+      "official_mismatch": 0,
+      "param": "2bc68b477304a30c17eab828f2219d05dfca54ab0596065b938f8dfbc57028d8",
+      "path": "/home/haozou/blade-nco-mainline/experiments/BLADE_LEHD_FIXED_K100_BLADE_HARD10K_V1/vendor/LEHD/TSP/result/20230509_153705_train/checkpoint-150.pt",
+      "permutation_diff": 0,
+      "sha": "ead8dc462d9b1f6a09fa77025ac8a0c594660f3f1f02fb0d104eeffe48fffa8c",
+      "single_diff": 0
+    },
+    "P": {
+      "epoch": 3100,
+      "fixed_diff": 0,
+      "fp64_tour_diff": 0,
+      "near_ties": 0,
+      "official_mismatch": 0,
+      "param": "f2a9e32b791f2db17d1bd8355ed0e4643cc9d09aeb15ad0d5f9ea0d7e4c477a1",
+      "path": "/home/haozou/blade-nco-mainline/pomo_lehd_interpretability/vendor/POMO/NEW_py_ver/TSP/POMO/result/saved_tsp100_model2_longTrain/checkpoint-3100.pt",
+      "permutation_diff": 0,
+      "sha": "5c624bc4b9eb30efb45bf50f927513ae46d483d623c3870211ba0cc2e7d400bf",
+      "single_diff": 0
+    }
+  },
+  "protocol": "6bebfbfc5fcca0509eceb6b0f224863a5c2ec17d2d1b89477f0eb2751a9e91ed",
+  "seed": "GPF7-20261229-roles-r1",
+  "source": "cd0d22aeb99aab282b23b425ac3ca904f574446e",
+  "state": "verified",
+  "ts": "2026-12-29T16:59:57.748024+00:00"
+}

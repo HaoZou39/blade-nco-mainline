@@ -1,0 +1,13 @@
+k,phase,n,blocks,question,estimate,ordinary_low,ordinary_high,lower,upper,threshold,passes,replicated,opposite_or_missed,chosen_A,min_abs_D_root,largest_miss,unsupported_families
+P,confirm9,512,64,W,0.0,0.0,0.0,,,0.02,False,False,0,0,GPF9-start-view-v1/confirm9/uniform/6/source/16,,"uniform,clustered,anisotropic,mixture"
+P,confirm9,512,64,R,0.30580357142857145,0.24330357142857148,0.36755952380952384,0.21389229917103617,0.39771484368610677,0.0,True,True,0,0,GPF9-start-view-v1/confirm9/uniform/6/source/16,,"uniform,clustered,anisotropic,mixture"
+P,confirm9,512,64,U,0.0,0.0,0.0,0.0,0.0,0.0,False,False,0,0,GPF9-start-view-v1/confirm9/uniform/6/source/16,,"uniform,clustered,anisotropic,mixture"
+P,replica9,512,64,W,0.0,0.0,0.0,,,0.02,False,False,0,0,GPF9-start-view-v1/replica9/uniform/10/source/0,,"uniform,clustered,anisotropic,mixture"
+P,replica9,512,64,R,0.3936011904761905,0.3225446428571429,0.46391369047619047,0.2848413998151034,0.5023609811372776,0.0,True,True,0,0,GPF9-start-view-v1/replica9/uniform/10/source/0,,"uniform,clustered,anisotropic,mixture"
+P,replica9,512,64,U,0.0,0.0,0.0,0.0,0.0,0.0,False,False,0,0,GPF9-start-view-v1/replica9/uniform/10/source/0,,"uniform,clustered,anisotropic,mixture"
+L,confirm9,512,64,W,0.0003544491921420004,0.0,0.0010633475764260012,,,0.02,False,False,1,512,GPF9-start-view-v1/confirm9/uniform/8/source/0,GPF9-start-view-v1/confirm9/clustered/0/source/29,"uniform,anisotropic,mixture"
+L,confirm9,512,64,R,0.23464280973305307,0.17005222908758547,0.2971546267372023,0.14129295148813326,0.3279926679779729,0.0,True,True,1,512,GPF9-start-view-v1/confirm9/uniform/8/source/0,GPF9-start-view-v1/confirm9/clustered/0/source/29,"uniform,anisotropic,mixture"
+L,confirm9,512,64,U,0.0,0.0,0.0,0.0,0.0,0.0,False,False,1,512,GPF9-start-view-v1/confirm9/uniform/8/source/0,GPF9-start-view-v1/confirm9/clustered/0/source/29,"uniform,anisotropic,mixture"
+L,replica9,512,64,W,0.001505819145945743,0.00022463135914374272,0.0034375351691335806,,,0.02,False,False,6,512,GPF9-start-view-v1/replica9/uniform/10/source/0,GPF9-start-view-v1/replica9/clustered/12/source/25,"uniform,anisotropic"
+L,replica9,512,64,R,0.2072573702349395,0.1459616199693082,0.26734979456534025,0.11341358260383164,0.3011011578660474,0.0,True,True,6,512,GPF9-start-view-v1/replica9/uniform/10/source/0,GPF9-start-view-v1/replica9/clustered/12/source/25,"uniform,anisotropic"
+L,replica9,512,64,U,0.0,0.0,0.0,0.0,0.0,0.0,False,False,6,512,GPF9-start-view-v1/replica9/uniform/10/source/0,GPF9-start-view-v1/replica9/clustered/12/source/25,"uniform,anisotropic"
